@@ -60,7 +60,7 @@ setup(**setup_args)
 
 This file is needed to for the package to work. 
 
-Now, replace your CMakeLists.txt with:
+Now, replace your `CMakeLists.txt` with:
 
 ```
 cmake_minimum_required(VERSION 2.8.3)

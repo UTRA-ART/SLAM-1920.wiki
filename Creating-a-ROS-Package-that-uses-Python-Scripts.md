@@ -18,7 +18,7 @@ The __init__.py is empty but it is necessary as it makes python recognize the fo
 
 ## Creating our Python code
 
-Now lets create our python function. Make a file in `tutorial_package` called `my_script.py` and type in the following:
+Now lets create our python function. Make a file in `tutorial_package` called `hello.py` and type in the following:
 
 ```
 def say(name):

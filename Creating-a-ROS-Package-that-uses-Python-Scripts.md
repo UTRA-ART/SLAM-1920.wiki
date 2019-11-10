@@ -1,4 +1,6 @@
 # Setting up a package that depends on rospy
+__Written by:__ [Federico Pizarro Bejarano](https://github.com/Federico-PizarroBejarano)
+
 Here we will be creating a ROS package that depends on rospy. Our package will print out a message to the screen. This is based off this tutorial, although it has been simplified: http://wiki.ros.org/rospy_tutorials/Tutorials/Makefile
 
 ## Setting up the package and structure

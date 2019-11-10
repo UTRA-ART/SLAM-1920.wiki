@@ -1,4 +1,6 @@
 ## Creating the goal-setting package
+__Written by:__ [Federico Pizarro Bejarano](https://github.com/Federico-PizarroBejarano)
+
 To create the package that will allow us to programmatically send goals to the /move_base/goal topic rather than clicking on rviz, we will follow the instructions on [creating a python package here](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-ROS-Package-that-uses-Python-Scripts) and then fill it with the code from [HotBlack Robotics](https://hotblackrobotics.github.io/en/blog/2018/01/29/action-client-py/). 
 
 Firstly create the basic structure of the package with using:

@@ -14,7 +14,7 @@ $ mkdir src/tutorial_package #this will be our python package
 $ touch src/tutorial_package/__init__.py
 ```
 
-The __init__.py is empty but it is necessary as it makes python recognize the folder as a python package.  
+The __init\__.py is empty but it is necessary as it makes python recognize the folder as a python package.  
 
 ## Creating our Python code
 

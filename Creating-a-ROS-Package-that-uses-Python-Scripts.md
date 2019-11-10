@@ -71,7 +71,7 @@ find_package(catkin REQUIRED COMPONENTS
 )
 
 catkin_python_setup()
-catkin_install_python(PROGRAMS bin/movebase_client DESTINATION ${PROJECT_NAME}/bin)
+catkin_install_python(PROGRAMS bin/hello DESTINATION ${PROJECT_NAME}/bin)
 ```
 
 If there are any different dependencies than the ones used in this tutorial, they will need to be here inside of `find_package`. 

@@ -25,7 +25,7 @@ rosrun nav_goal movebase_client
 ```
 
 ## Extending it to pass a user-defined goal dynamically
-Instead of hard-coding a goal, modify the the `movebase_client.py to take in three variables, `x`, `y`, and `yaw`. Set `goal.target_pose.pose.position.x` and `goal.target_pose.pose.position.y` to `x` and `y` respectively, and then convert `yaw` to a quaternion using the inbuilt method in the `tf` package and set the quaternions to the returned value. 
+Instead of hard-coding a goal, modify the the `movebase_client.py` to take in three variables, `x`, `y`, and `yaw`. Set `goal.target_pose.pose.position.x` and `goal.target_pose.pose.position.y` to `x` and `y` respectively, and then convert `yaw` to a quaternion using the inbuilt method in the `tf` package and set the quaternions to the returned value. 
 
 In the executable you will need to `import sys` and use the `sys.argv` array to pass in the variables to the function. Make sure that the user has passed in the correct number of variables and set them to floats. 
 

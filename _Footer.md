@@ -1,1 +1,0 @@
-Written by: [Federico Pizarro Bejarano](https://github.com/Federico-PizarroBejarano)

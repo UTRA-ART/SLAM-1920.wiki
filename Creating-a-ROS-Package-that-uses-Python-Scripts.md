@@ -62,7 +62,7 @@ This file is needed to for the ROS package to work.
 
 Now, replace your `CMakeLists.txt` with:
 
-```shell
+```
 cmake_minimum_required(VERSION 2.8.3)
 project(my_pkg)
 

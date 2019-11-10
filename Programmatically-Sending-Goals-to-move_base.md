@@ -36,3 +36,5 @@ That is enough to allow the user to pass in their own desired position and orien
 ```shell
 rosrun nav_goal movebase_client X_VALUE Y_VALUE YAW_VALUE
 ```
+
+Remember to include all three values, and that each value must be an integer or float.

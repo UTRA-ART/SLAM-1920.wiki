@@ -85,7 +85,7 @@ Now return to the workspace and enter:
 ```shell
 $ cd ~/catkin_ws
 $ catkin_make
-$ . devel/setup.bash
+$ . devel/setup.bash  # only needed when the directory structure changes
 ```
 
 If everything works well, you can run:

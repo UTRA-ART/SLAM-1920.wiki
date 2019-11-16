@@ -1,0 +1,27 @@
+**Objective : **
+
+-Document the SLAM package chosen for the rover and the reasoning behind doing so 
+
+**Key Factors in decision : **
+
+- Package Performance - How well the package can model real world and perform SLAM mostly based on research papers and the metrics by the researchers 
+
+- Compatibility with rover - Is the robot configured with onboard components that we can use to run the SLAM package to its full potential
+
+- Ease of integration - How costly in terms of time and effort is it to integrate with our rover
+
+**Methodology :** 
+
+- We compared popular slam packages based on package performance and narrowed our choices to rtab_map ,cartographer and gmapping to be the best for 2D SLAM with LIDAR .
+
+- Rtab_map while being best in terms of performance needs some form of depth sensor like a Kinect/realsense for optimal performance.
+
+- Cartographer seems to be harder to integrate and test with (I think we really need to look into this more).
+
+- Currently we believe gmapping to be most compatible and easy to use with the rover . This is subject to change in light of new information
+
+**References :** 
+
+- https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf
+- more references in github issue if needed 
+

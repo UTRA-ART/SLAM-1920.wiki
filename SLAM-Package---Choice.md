@@ -8,7 +8,7 @@
 
 - Compatibility with rover - Is the robot configured with onboard components that we can use to run the SLAM package to its full potential
 
-- Ease of integration - How costly in terms of time and effort is it to integrate with our rover
+- Ease of integration and testing - How costly in terms of time and effort is it to integrate and test with our rover
 
 **Methodology :** 
 

@@ -1,8 +1,8 @@
-**Objective : **
+**Objective :** 
 
--Document the SLAM package chosen for the rover and the reasoning behind doing so 
+- Document the SLAM package chosen for the rover and the reasoning behind doing so 
 
-**Key Factors in decision : **
+**Key Factors in decision :** 
 
 - Package Performance - How well the package can model real world and perform SLAM mostly based on research papers and the metrics by the researchers 
 

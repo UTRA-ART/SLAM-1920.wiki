@@ -1,13 +1,13 @@
 # AMCL against a static map
 __Written by:__ [Michael Ruan](https://github.com/1999michael)
+Dependencies: ROS husky_navigation
+
+Our aim is to be able to localize our robot using AMCL with respect to some static map (here we use the husky playpen).
 
 ## How to generate a static map
 To generate a static map refer to ___ (SLAM issue #20 corresponding wiki page)
 
 ## Static map node implementation
-
-Dependencies: ROS husky_navigation
-Map Source: ROS husky_navigation
 
 In move_base.launch, we first reference a static map, and launch a node that will give the static map to RVIZ via the /map_server node. This is done with the code below (ommited "<", "\>").
 <pre>
@@ -30,8 +30,6 @@ For more information about AMCL ROS implementation, checkout http://wiki.ros.org
 For more information about AMCL from a theoretical standpoint, checkout https://en.wikipedia.org/wiki/Monte_Carlo_localization
 
 ## Implementation
-
-Dependencies: ROS husky_navigation
 
 To launch the AMCL localization node in move_base.launch, we run:
 <pre>

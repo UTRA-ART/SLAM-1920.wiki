@@ -38,3 +38,8 @@ include file="$(find husky_navigation)/launch/amcl.launch"
 </pre>
 
 which references the husky_navigation AMCL.
+
+Additionally, we can choose for the global costmap to have its global frame to be either the map or the odom frame. With a static map present, map should be used. To toggle between the two, we zoom into the move_base.launch file and change the value from "map" to "odom" as one sees fit.
+<pre>
+param name="global_frame" type="string" value="map"
+</pre>

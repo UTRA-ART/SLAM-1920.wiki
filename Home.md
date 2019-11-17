@@ -6,6 +6,7 @@ Welcome to the SLAM wiki!
 **Creating and Using Our Packages**
 * [Husky Navigation Stack](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-Package-for-using-the-Navigation-Stack)
 * [Sending Goals to move_base](https://github.com/UTRA-ART/SLAM/wiki/Programmatically-Sending-Goals-to-move_base)
+* [AMCL against a static map](https://github.com/UTRA-ART/SLAM/wiki/AMCL-(localization)-against-a-static-map)
 
 **Work History Documentation**
 * [SLAM Package](https://github.com/UTRA-ART/SLAM/wiki/SLAM-Package---Choice)

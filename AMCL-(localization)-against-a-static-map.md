@@ -1,8 +1,8 @@
 # AMCL against a static map
 __Written by:__ [Michael Ruan](https://github.com/1999michael)  
-Dependencies: ROS husky_navigation
 
-Our aim is to be able to localize our robot using AMCL with respect to some static map (here we use the husky playpen).
+Dependencies: ROS husky_navigation  
+Our aim is to be able to localize our robot using AMCL with against a static map (here we use the husky playpen).
 
 ---
 ## How to generate a static map

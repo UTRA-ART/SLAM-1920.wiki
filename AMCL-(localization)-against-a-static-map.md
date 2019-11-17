@@ -36,4 +36,4 @@ To launch the AMCL localization node in move_base.launch, we run:
 include file="$(find husky_navigation)/launch/amcl.launch"
 </pre>
 
-which simply references the husky_navigation AMCL.
+which references the husky_navigation AMCL.

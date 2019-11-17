@@ -4,6 +4,7 @@ Dependencies: ROS husky_navigation
 
 Our aim is to be able to localize our robot using AMCL with respect to some static map (here we use the husky playpen).
 
+---
 ## How to generate a static map
 To generate a static map refer to ___ (SLAM issue #20 corresponding wiki page)
 
@@ -16,12 +17,12 @@ node name="map_server" pkg="map_server" type="map_server" args="$(arg map_file)"
 </pre>
 The first line will reference the husky_navigation playpen_map.yaml file that will reference the playpen_map.pgm file (the occupancy image file). The second line will publish a node under the name map_server with the playpen_map occupancy grid.
 
-Should we wish to reference a different map, we would change the first line to reference a different static map.
+To reference a different map, we would change the first line to reference a different static map of our choice.
 
 ---
-## What is AMCL
+## What is AMCL?
 
-Short for Adaptive Monte Carlo Localization, AMCL aims to localize the robot using laser scan data, or some form of depth data, to understand where the robot (from the base-frame) is with respect to some map--to the map frame. With AMCL, and essentially any localization method, the more a robot explores a map, the more certain the robot is of its pose in the map. 
+Short for Adaptive Monte Carlo Localization, AMCL aims to localize the robot using laser scan data, or some form of depth data, in addition to odometry information to estimate where the robot is with respect to some map--the map frame. With AMCL, and essentially any localization method, the more a robot explores a map, the more certain the robot is of its pose in the map. 
 
 Below is a block diagram depicting how the transform frames would connect with AMCL and without AMCL (i.e. only odometry).
 ![](http://wiki.ros.org/amcl?action=AttachFile&do=get&target=amcl_localization.png)

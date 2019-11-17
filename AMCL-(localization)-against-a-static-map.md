@@ -1,3 +1,6 @@
+# AMCL against a static map
+__Written by:__ [Michael Ruan](https://github.com/1999michael)
+
 ## How to generate a static map
 To generate a static map refer to ___ (SLAM issue #20 corresponding wiki page)
 
@@ -35,6 +38,4 @@ To launch the AMCL localization node in move_base.launch, we run:
 include file="$(find husky_navigation)/launch/amcl.launch"
 </pre>
 
-which simply references the husky_navigation amcl launch file. 
-
-__Written by:__ [Michael Ruan](https://github.com/1999michael)
+which simply references the husky_navigation AMCL.

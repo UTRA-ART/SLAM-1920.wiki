@@ -38,7 +38,7 @@ $ roslaunch husky_gazebo husky_playpen.launch
 $ roslaunch husky_viz view_robot.launch
 # In rviz, tick the "Navigation" tick box
 
-# [Terminal 3] Start up the Navigation Stack
+# [Terminal 3] Start up the Navigation Stack and AMCL localization
 # NOTE: make sure you build the package first!
 $ roslaunch nav_husky_gazebo/launch/move_base_amcl.launch
 ```

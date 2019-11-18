@@ -30,16 +30,16 @@ Below is a block diagram depicting how the transform frames would connect with A
 For more information about AMCL ROS implementation, checkout http://wiki.ros.org/amcl  
 For more information about AMCL from a theoretical standpoint, checkout https://en.wikipedia.org/wiki/Monte_Carlo_localization
 
-## Implementation
+## How to run AMCL against a static map with move_base
+```
+# [Terminal 1] Start up the Robot in simulation
+$ roslaunch husky_gazebo husky_playpen.launch
 
-To launch the AMCL localization node in move_base.launch, we run:
-<pre>
-include file="$(find husky_navigation)/launch/amcl.launch"
-</pre>
+# [Terminal 2] Start rviz
+$ roslaunch husky_viz view_robot.launch
+# In rviz, tick the "Navigation" tick box
 
-which references the husky_navigation AMCL.
-
-Additionally, we can choose for the global costmap to have its global frame to be either the map or the odom frame. With a static map present, map should be used. To toggle between the two, we zoom into the move_base.launch file and change the value from "map" to "odom" as one sees fit.
-<pre>
-param name="global_frame" type="string" value="map"
-</pre>
+# [Terminal 3] Start up the Navigation Stack
+# NOTE: make sure you build the package first!
+$ roslaunch nav_husky_gazebo/launch/move_base.launch
+```

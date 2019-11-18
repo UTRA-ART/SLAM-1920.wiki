@@ -1,23 +1,22 @@
 # AMCL against a static map
 __Written by:__ [Michael Ruan](https://github.com/1999michael)  
 
-Dependencies: ROS husky_navigation  
 Our aim is to be able to localize our robot using AMCL with against a static map (here we use the husky playpen).
 
 ---
 ## How to generate a static map
-To generate a static map refer to ___ (SLAM issue #20 corresponding wiki page)
+To generate a static map refer to ___ (SLAM issue #20 corresponding wiki page).
 
 ## Static map node implementation
 
 In move_base.launch, we first reference a static map, and launch a node that will give the static map to RVIZ via the /map_server node. This is done with the code below (ommited "<", "\>").
 <pre>
-arg name="map_file" default="$(find husky_navigation)/maps/playpen_map.yaml"
+arg name="map_file" default="$(find nav_husky_gazebo)/maps/playpen_map.yaml"
 node name="map_server" pkg="map_server" type="map_server" args="$(arg map_file)"
 </pre>
-The first line will reference the husky_navigation playpen_map.yaml file that will reference the playpen_map.pgm file (the occupancy image file). The second line will publish a node under the name map_server with the playpen_map occupancy grid.
+The first line will reference the playpen_map.yaml file that will reference the playpen_map.pgm occupancy grid. The second line will publish a node under the name map_server with the playpen_map occupancy grid.
 
-To reference a different map, we would change the first line to reference a different static map of our choice.
+To reference a different map, we would change the first line's relative file location to a map of our choice.
 
 ---
 ## What is AMCL?

@@ -24,4 +24,8 @@
 
 - https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf
 - more references in github issue if needed 
-
+---
+## Using gmapping (gmap package)
+- To use gmapping on its own run: `$ roslaunch gmap gmapping.launch`
+- To use gmapping + navigation stack run: `$ roslaunch gmap gmapping_navigation.launch`
+- To save the current map run: `$ rosrun map_server map_saver -f SLAM/slam-ws/src/gmap/map/<file-name>`

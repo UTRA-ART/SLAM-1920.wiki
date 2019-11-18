@@ -40,5 +40,5 @@ $ roslaunch husky_viz view_robot.launch
 
 # [Terminal 3] Start up the Navigation Stack
 # NOTE: make sure you build the package first!
-$ roslaunch nav_husky_gazebo/launch/move_base.launch
+$ roslaunch nav_husky_gazebo/launch/move_base_amcl.launch
 ```

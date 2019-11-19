@@ -42,3 +42,10 @@ $ roslaunch husky_viz view_robot.launch
 # NOTE: make sure you build the package first!
 $ roslaunch nav_husky_gazebo/launch/move_base_amcl.launch
 ```
+
+## Using 2D pose estimate
+
+This is used to set the pose of the robot in the map frame at any time, but is helpful for the robot's localization to converge quicker if you set the initial robot pose close to where the robot actually is. To do this, we do the following:
+1. change odom to map in rviz in "global options"-->"fixed frames"
+2. click the 2D pose estimate that you wish to give the robot. The robot will move to that pose with respect to the fixed map
+note: your pose estimate should be close to the robot's actual pose, else this may mess up navigation.

@@ -38,14 +38,18 @@ $ roslaunch husky_gazebo husky_playpen.launch
 $ roslaunch husky_viz view_robot.launch
 # In rviz, tick the "Navigation" tick box
 
-# [Terminal 3] Start up the Navigation Stack and AMCL localization
+# [Terminal 3] Start up the Navigation Stack and AMCL
 # NOTE: make sure you build the package first!
 $ roslaunch nav_husky_gazebo/launch/move_base_amcl.launch
 ```
 
-## Using 2D pose estimate
+## Using 2D pose estimate and AMCL pose array
 
-This is used to set the pose of the robot in the map frame at any time, but is helpful for the robot's localization to converge quicker if you set the initial robot pose close to where the robot actually is. To do this, we do the following:
+It is necessary to set the initial robot pose close to where the robot actually is when starting navigation. This will allow the robot to have an estimate of where the robot actually is. Note that a not too erroneous pose estimate will eventually converge to the robot's true pose with respect to the map frame eventually. To do this, we do the following (after running all the above terminal commands):
 1. change odom to map in rviz in "global options"-->"fixed frames"
-2. click the 2D pose that you wish for the robot to have. The robot will move to that pose with respect to the fixed map frame.
+2. add --> PoseArray
+3. change the PoseArray topic name to "particlecloud". You should now be able to see a lot of red arrows, representing the possible poses the robot is at.
+4. click the 2D pose estimate button, and pick a pose that you wish for the robot to have. The robot will spawn at that pose with respect to the fixed map frame. Ideally, it should be as close to the robot's actual pose as possible to provide faster localization convergence, but can be slightly off to show to prowess of amcl.
+5. use the 2D nav goal button to pick new navigation goals. As the robot moves, the pose array should converge closer and closer to the robot's true pose.
+
 note: your pose estimate should be close to the robot's actual pose, else this may mess up navigation.

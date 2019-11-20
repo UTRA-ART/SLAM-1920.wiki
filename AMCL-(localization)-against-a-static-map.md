@@ -40,7 +40,7 @@ $ roslaunch husky_viz view_robot.launch
 
 # [Terminal 3] Start up the Navigation Stack and AMCL
 # NOTE: make sure you build the package first!
-$ roslaunch nav_husky_gazebo/launch/move_base_amcl.launch
+$ roslaunch nav_hamcl move_base_amcl.launch
 ```
 
 ## Using 2D pose estimate and AMCL pose array

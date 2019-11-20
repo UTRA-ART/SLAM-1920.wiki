@@ -24,7 +24,7 @@ $ roslaunch husky_viz view_robot.launch
 
 # [Terminal 3] Start up the Navigation Stack
 # NOTE: make sure you build the package first!
-$ roslaunch nav_husky_gazebo/launch/move_base.launch
+$ roslaunch nav_husky_gazebo move_base.launch
 ```
 To get the robot to navigate, set a 2D Nav Goal in rviz. With the Navigation enabled, it should attempt to autonomously navigate to the goal (this may fail for difficult goals, but will succeed for easy to reach goals). You can also set a goal programmatically by following the instructions [here](https://github.com/UTRA-ART/SLAM/wiki/Programmatically-Sending-Goals-to-move_base).
 - **NOTE:** *Difficult* goals is another way of saying corner cases the Nav stack isn't configured to handle yet.

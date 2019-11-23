@@ -28,4 +28,5 @@
 ## Using gmapping (gmap package)
 - To use gmapping on its own run: `$ roslaunch gmap gmapping.launch`
 - To use gmapping + navigation stack run: `$ roslaunch gmap gmapping_navigation.launch`
-- To save the current map run: `$ rosrun map_server map_saver -f SLAM/slam-ws/src/gmap/map/<file-name>`
+- To save the current map run: `$ rosrun map_server map_saver -f <path-to-desired-file-location>/<file-name>`
+- To view the map created use `$ xdg-open <path-to-desired-file-location>/<file-name>`

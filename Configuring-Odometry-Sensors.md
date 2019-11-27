@@ -53,7 +53,7 @@ LIDARs are generally TOF to calculate point clouds. Motion is determined by opti
 ### Optical Camera: (Used for Visual Odometry) ###
 Passive technique that captures images using a stereo camera pair to triangulate points in the image. Point clouds from different frames are matched optimally to determine motion. Due to the large amount of distinct visual features found in images, it is generally more robust and reliable than other sensors. Due to its passive nature, it does not face interference issues that other TOF sensors do.
 
-**NOTE:** it is possible to use a single camera and calculate motion data using pixel displacement b/w frames.
+**NOTE:** it is possible to use a single camera and calculate motion data using pixel displacement between frames.
 - Generally computationally expensive.
 - Sensitive to camera calibration.
-- Sensitive to lighting environment, presence of textured surfaces, presence of shadows, and blur.
+- Sensitive to lighting environment, lack of textured surfaces, presence of shadows, and blur.

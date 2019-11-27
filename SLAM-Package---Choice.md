@@ -15,10 +15,13 @@
 - We compared popular slam packages based on package performance and narrowed our choices to rtab_map ,cartographer and gmapping to be the best for 2D SLAM with LIDAR .
 
 - Rtab_map while being best in terms of performance needs some form of depth sensor like a Kinect/realsense for optimal performance.
+  - **NOTE:** We have a camera (stereo) on board (or else how will the CV team do CV). We can leverage it using Rtab_map
 
 - Cartographer seems to be harder to integrate and test with (I think we really need to look into this more).
 
 - Currently we believe gmapping to be most compatible and easy to use with the rover . This is subject to change in light of new information
+  - **NOTE:** Gmapping is not recommended to use for short range LIDARs such as Hokuyo (our LIDAR) with standard parameter settings. See [this](https://openslam-org.github.io/gmapping.html) link for reference
+  - **NOTE:** Gmapping is no longer maintained (thus perhaps getting outdated)
 
 **References :** 
 

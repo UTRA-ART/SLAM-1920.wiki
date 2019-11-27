@@ -8,7 +8,7 @@ According to [TTU Advanced Robotics](http://ttuadvancedrobotics.wikidot.com/odom
 - Odometry is the use of collecting data from actuators and encoders to determine position and velocity of a robot from its staring position. Odometry is a form of [Dead Reckoning](https://en.wikipedia.org/wiki/Dead_reckoning) - each new position is based off of the previous position. So any errors developed each time a new position is calculated are accumulated. The further the robot has to travel the more errors it will accumulate since each new position is based off of its previous one.
 
 # How do we Localize using Odometry? #
-The following table was reproduced from [https://link.springer.com/article/10.1186/s40064-016-3573-7](https://link.springer.com/article/10.1186/s40064-016-3573-7) and serves as a good summary.
+The following table was reproduced from the paper [Review of visual odometry: types, approaches, challenges, and applications](https://link.springer.com/article/10.1186/s40064-016-3573-7) and serves as a good summary.
 
 |**Sensor/technology**|**Advantages**|**Disadvantages**|
 |:---:|---|---|

@@ -1,6 +1,6 @@
 **General ROS and Technical Help**
 * [Creating a rospy package](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-ROS-Package-that-uses-Python-Scripts)
-* [Odometry - General-Information](https://github.com/UTRA-ART/SLAM/wiki/Odometry---General-Information)
+* [Odometry - General Information](https://github.com/UTRA-ART/SLAM/wiki/Odometry---General-Information)
 
 **Creating and Using Our Packages**
 * [Husky Navigation Stack](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-Package-for-using-the-Navigation-Stack)

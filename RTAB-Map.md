@@ -19,12 +19,15 @@ Stereo Camera
 * Model: _____
 * Nodes: _____
 * Dependencies: viso2_ros, stereo_image_proc
+
 Laser Scan
 * Model: Hokuyo Node
 * Nodes: hokuyo_node
+
 IMU
 * Model: _____
 * Nodes: xyzrpy? quaternion?
+
 Odometry
 * Model: Encoder
 * Nodes: nav_msgs/odom

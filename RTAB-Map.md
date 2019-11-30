@@ -52,6 +52,22 @@ Block diagram showing how data flows from input sensors to rtabmap and rviz (rvi
 ## Mapping
 output file: database file (.db)
 
+### Occupancy Grid
+Grid/FromDepth: If true, occupancy grid generated from stereo camera, else occupancy grid generated from laser scans.
+
+
+## Map post-processing
+Given an unprocessed map, the aim of post-processing is to perform loop closure detection, neighbor link refinement, and 
+
 ## Localization (against static map)
+
+
+## Concerns
+1. Can stereo move well in both horizontal (yaw) and vertical (moving up/down a ramp) direction?
+2. How to perform post processing to produce a good occupancy grid
+  * Identifying optimization methods and tuning parameters (GTSAM, G2O, Sparse Bundle Adjustment--SBA, etc.)
+  * Identifying stereo parameters to tune (confidence, max range, calibration parameters, etc.)
+3. Do ramps affect occupancy grid generation?
+
 
 

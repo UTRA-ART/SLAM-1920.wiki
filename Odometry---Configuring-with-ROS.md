@@ -16,6 +16,18 @@ geometry_msgs/TwistWithCovariance twist
 
 # Connecting Odometry Sensors to ROS #
 [to be completed on a per sensor basis]
+### Encoders ###
+- Rosserial
+
+### IMU ###
+- Wii Motion Plus
+- Microstrain 3dm-gx1
+
+### GPS ###
+- How to use as an Odometer? Can we use it for position correction?
+
+### Visual Odometry ###
+- RTAB Map has nodes that computes odometry data using Stereo/RGBD cameras [Explain that here]
 
 # Fusing Odometry Sensor Data #
 Given that we have multiple sensors that provide us Odometry data, we would like to leverage them all to give us more accurate localization and movement readings. The [`robot_localization`](http://wiki.ros.org/robot_localization) ROS package combines Odometry data to do just that ...

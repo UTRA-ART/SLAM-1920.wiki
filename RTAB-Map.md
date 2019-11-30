@@ -57,7 +57,7 @@ Grid/FromDepth: If true, occupancy grid generated from stereo camera, else occup
 
 
 ## Map post-processing
-Given an unprocessed map, the aim of post-processing is to perform loop closure detection, neighbor link refinement, and 
+Given an unprocessed map, the aim of post-processing is to perform loop closure detection, neighbor link refinement, and global link refinement, to create a more accurate occupancy grid
 
 ## Localization (against static map)
 

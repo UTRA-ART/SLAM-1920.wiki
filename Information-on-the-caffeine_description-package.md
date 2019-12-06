@@ -15,19 +15,28 @@ roslaunch caffeine_description caffeine_rviz.launch
 These are the two main commands that you will use.
 
 2. File structure
-*launch contains all the launch files necessary for running caffeine 
-*urdf contains all the urdf and mesh files for caffeine
-*rviz contains the rviz configuration file used in caffeine_rviz.launch
+
+* launch contains all the launch files necessary for running caffeine 
+
+* urdf contains all the urdf and mesh files for caffeine
+
+* rviz contains the rviz configuration file used in caffeine_rviz.launch
 
 3. Describing the files within the urdf folder
-*The meshes folder contains .stl or .dae mesh files that are used in the robot.
+
+* The meshes folder contains .stl or .dae mesh files that are used in the robot.
 These are simply just CAD files of links (i.e. the houkyo laser).
-*The constants.xacro file simply contains definitions for all the constants used.
-*The inertias.xacro contain xacro macros defining methods to calculate moment of inertia tensors.
-*The caffeine.urdf.xacro file contains the description of the robot
-*The caffeine.urdf.gazebo file contains configurations necessary for Gazebo (e.g. giving laser scan, cmd_vel, etc)
+
+* The constants.xacro file simply contains definitions for all the constants used.
+
+* The inertias.xacro contain xacro macros defining methods to calculate moment of inertia tensors.
+
+* The caffeine.urdf.xacro file contains the description of the robot
+
+* The caffeine.urdf.gazebo file contains configurations necessary for Gazebo (e.g. giving laser scan, cmd_vel, etc)
 
 4. More details on caffeine.urdf.xacro
+
 Within this file, the base link is called base_link. This can be seen as the main reference frame of our robot.
 Afterwards, links and joints are defined. 
 
@@ -38,6 +47,7 @@ Note 2: Currently, the transmissions for the wheels use effort controllers. This
 should be noted if it comes up.
 
 5. More details on caffeine.gazebo.xacro
+
 This file contains 3 main plugins.
 
 The first one is ros_control. This is necessary to include to interface between ros and gazebo.

@@ -1,6 +1,7 @@
-Familiarity with URDF, xacro and Gazebo plugins is assumed. See the following resources if necessary:
-On URDF + xacro: http://wiki.ros.org/urdf/Tutorials
-On Gazebo plugins: http://gazebosim.org/tutorials?tut=ros_gzplugins
+Familiarity with URDF, xacro and Gazebo plugins is assumed. 
+See the following resources if necessary:
+* On URDF + xacro: http://wiki.ros.org/urdf/Tutorials
+* On Gazebo plugins: http://gazebosim.org/tutorials?tut=ros_gzplugins
 
 Make sure you clone the necessary repository, and then source your work space before proceeding. 
 

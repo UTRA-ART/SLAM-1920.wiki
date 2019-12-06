@@ -10,3 +10,4 @@ Welcome to the SLAM wiki!
 * [Sending Goals to move_base](https://github.com/UTRA-ART/SLAM/wiki/Programmatically-Sending-Goals-to-move_base)
 * [AMCL against a static map](https://github.com/UTRA-ART/SLAM/wiki/AMCL-(localization)-against-a-static-map)
 * [SLAM Package](https://github.com/UTRA-ART/SLAM/wiki/SLAM-Package---Choice)
+* [Information about caffeine_description](https://github.com/UTRA-ART/SLAM/wiki/Information-on-the-caffeine_description-package)

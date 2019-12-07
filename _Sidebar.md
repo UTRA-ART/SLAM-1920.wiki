@@ -1,5 +1,6 @@
 **General ROS and Technical Help**
 * [Creating a rospy package](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-ROS-Package-that-uses-Python-Scripts)
+* [Model the Robot](https://github.com/UTRA-ART/SLAM/wiki/Model-the-Robot)
 * [Odometry - General Information](https://github.com/UTRA-ART/SLAM/wiki/Odometry---General-Information)
 * [Odometry - Configuring with ROS](https://github.com/UTRA-ART/SLAM/wiki/Odometry---Configuring-with-ROS)
 

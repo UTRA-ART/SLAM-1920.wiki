@@ -15,7 +15,7 @@ A default `robot_setup.launch` file looks as follow:
     <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher"/>
 	
     <!-- Publish Robot State from URDF -->
-	<node pkg="robot_state_publisher" type="robot_state_publisher" name="robot_state_publisher"/>
+    <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher"/>
 </launch> 
 ```
 

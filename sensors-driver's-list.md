@@ -1,4 +1,4 @@
-=====================**urg_node**=============================
+##urg_node##
 
 ```
 sudo apt-get install ros-kinetic-urg-node to install urg-node
@@ -15,9 +15,9 @@ rviz rviz
 Add Laserscan and set topic to scan 
 Change frame to laser 
 
-=====================**phidgets_imu**=============================
+##phidgets_imu##
 
-Using Source -
+Using Source (I used this method)-
 ```
 git clone -b <ros_distro> https://github.com/ros-drivers/phidgets_drivers.git
 sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev

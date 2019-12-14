@@ -1,13 +1,17 @@
 ======================**urg_node **=============================
-- sudo apt-get install ros-kinetic-urg-node to install urg-node
-- Connect to the LIDAR through the USB port 
-- Make sure you see /dev/ttyACM0
-- chmod u+x /dev/ttyACM0
-- roscore 
-- rosrun urg_node_serial_port:=/dev/ttyACM0
-- launch rviz
-- Add Laserscan and set topic to scan 
-- Change frame to laser 
+'''
+sudo apt-get install ros-kinetic-urg-node to install urg-node
+'''
+Connect to the LIDAR through the USB port 
+Make sure you see /dev/ttyACM0
+'''
+chmod u+x /dev/ttyACM0
+roscore 
+rosrun urg_node_serial_port:=/dev/ttyACM0
+rviz rviz
+'''
+Add Laserscan and set topic to scan 
+Change frame to laser 
 ==================================================================
 
 =====================**phidgets_imu**=============================

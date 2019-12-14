@@ -37,4 +37,3 @@ sudo apt-get install ros-kinetic-phidgets-imu
 roscore
 roslaunch imu_single_nodes.launch
 ```
-==================================================================

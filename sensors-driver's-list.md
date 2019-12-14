@@ -14,7 +14,6 @@ rviz rviz
 
 Add Laserscan and set topic to scan 
 Change frame to laser 
-==================================================================
 
 =====================**phidgets_imu**=============================
 

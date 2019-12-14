@@ -77,3 +77,7 @@ To use the GPS with `robot_localization`, we interface it with its [`navsat_tran
 ### Visual Odometry ###
 - RTAB Map has nodes that computes odometry data using Stereo/RGBD cameras [Explain that here]
 - RTAB Map has nodes that computes odometry data using LIDAR and the ICP (Iterative Closest Point) algorithm [Explain that here]
+
+For information on how to interface with sensors using ros refer to
+
+* [sensor-drivers-list](https://github.com/UTRA-ART/SLAM/wiki/sensor-drivers-list) 

@@ -22,7 +22,7 @@ This section will follow with general settings that need to be set up for `robot
 ### Installing the ROS Package ###
 To install `robot_localization` run:
 ```
-$ sudo apt-get install ros-kinetic-robot_localization
+$ sudo apt-get install ros-kinetic-robot-localization
 ```
 - **NOTE:** If this does not work, try installing the package into your workspace from source. See the [ROS answers](https://answers.ros.org/question/271213/solved-how-can-i-install-robot_localization/) page for details.
 

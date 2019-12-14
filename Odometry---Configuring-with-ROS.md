@@ -58,6 +58,8 @@ Each sensor is configured to specify which values it is providing to `robot_loca
                                    roll_rate, pitch_rate, yaw_rate,
                                    x_accel,   y_accel,    z_accel]</rosparam>
 ```
+### GPS Configuration ##
+To use the GPS with `robot_localization`, we interface it with its [`navsat_transform_node`](http://docs.ros.org/melodic/api/robot_localization/html/navsat_transform_node.html). This node will then publish an `Odometry` message which contains the GPS coordinates in the robot's world frame. Then, this message is passed into the `[*kf]_localization_node` as an input to be fused.
 
 # Connecting Odometry Sensors to ROS #
 [to be completed on a per sensor basis]

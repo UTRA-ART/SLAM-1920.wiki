@@ -1,4 +1,4 @@
-##urg_node##
+## urg_node ##
 
 ```
 sudo apt-get install ros-kinetic-urg-node to install urg-node
@@ -15,7 +15,7 @@ rviz rviz
 Add Laserscan and set topic to scan 
 Change frame to laser 
 
-##phidgets_imu##
+## phidgets_imu ##
 
 Using Source (I used this method)-
 ```

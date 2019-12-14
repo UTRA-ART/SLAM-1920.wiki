@@ -11,6 +11,7 @@ roscore
 rosrun urg_node_serial_port:=/dev/ttyACM0
 rviz rviz
 ```
+
 Add Laserscan and set topic to scan 
 Change frame to laser 
 ==================================================================

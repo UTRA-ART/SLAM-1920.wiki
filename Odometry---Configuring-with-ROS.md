@@ -42,7 +42,7 @@ We launch the following the node:
     ...
     # Specify ROS params here
     ...
-<node/>
+</node>
 ```
 
 Each sensor to be used must be named appropriately (depending on the type of sensor it is) and specify the topic publishing the appropriate message type. Here is the general sensor specification:

@@ -1,5 +1,23 @@
-Welcome to the SLAM wiki!
+Welcome to the SLAM wiki. You can find everything you need to know about our team right here.
 
+## Getting Started with ROS
+Our robot code is developed using the [Robot Operating System](http://wiki.ros.org/) (ROS). if you are unfamiliar with ROS and/or require help setting it up, we have some tutorials below:
+
+1.  [Installing and Configuring Your ROS Environment](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment):  
+How to install ROS and configure the ROS environment for development.
+
+2. [Creating and Building a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-ROS-Package):  
+How to create a ROS package using `catkin_make` and build it using `catkin_build`.
+
+3. [Understanding ROS Nodes, Topics, and Messages]():  
+How nodes use messages communicate with each other through topics.
+
+4. [Writing a Publisher and Subscriber]():  
+How to write a publisher and subscriber.
+
+Once you have setup your system with ROS, you can begin to learn more about SLAM.
+
+## Additional Resources
 **General ROS and Technical Help**
 * [Creating a rospy package](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-ROS-Package-that-uses-Python-Scripts)
 * [Model the Robot](https://github.com/UTRA-ART/SLAM/wiki/Model-the-Robot)

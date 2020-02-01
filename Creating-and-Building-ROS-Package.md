@@ -32,11 +32,6 @@ catkin_create_pkg <package_name> [dependency1] [dependency2]
 ```
 Your package may or may not have some dependencies - these arguments are optional.
 
-> Try creating a package called "tutorial" that depends on the [roscpp](http://wiki.ros.org/roscpp), [rospy](http://wiki.ros.org/rospy), and [std_msgs](http://wiki.ros.org/std_msgs) packages. You can use
->```
->catkin_create_pkg tutorial roscpp rospy std_msgs
->```
-
 ## Building the Catkin Package
 You can build the catkin package by [Building the Catkin Workspace](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment#building-the-catkin-workspace) in which it is contained.
 

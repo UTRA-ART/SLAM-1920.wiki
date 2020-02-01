@@ -1,6 +1,6 @@
 # Understanding Publisher/Subscriber Nodes
 In this part of the tutorial, you will understand how publisher/subscriber nodes work.
->**Note:** Make sure you have completed the [Understanding ROS Architecture]() section.
+>**Note:** Make sure you have completed up to the [Client Libraries](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#client-libraries) section.
 
 A **publisher** is any node that publishes (i.e., writes) messages to a topic. A **subscriber** is any node that subscribes to (i.e., reads) messages from a topic.
 

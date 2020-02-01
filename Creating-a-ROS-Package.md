@@ -1,6 +1,6 @@
 # Creating a ROS Package
 In this part of the tutorial, you will learn how to create a ROS package.
->**Note:** Make sure you have completed the [Installing and Configuring your ROS Environment]() section.
+>**Note:** Make sure you have completed the [Installing and Configuring your ROS Environment](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment) section.
 
 ## Creating a Catkin Package
 ### Catkin Package Structure

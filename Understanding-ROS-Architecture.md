@@ -30,57 +30,28 @@ The `roscore` node is a special node responsible for managing other nodes. This 
 ```
 roscore
 ```
-### Using `rosnode`
-The [rosnode](http://wiki.ros.org/rosnode) tool can be used to display information about the ROS nodes that are currently running.
-
-Open up a new terminal.
->**Note**: When opening a new terminal your environment is reset and your ~/.bashrc file is sourced. If you have trouble running commands like `rosnode` then you might need to add some environment setup files to your `~/.bashrc` or manually re-source them.
+### Using [rosnode](http://wiki.ros.org/rosnode)
+The `rosnode` tool can be used to display information about the ROS nodes.
 
 We can see which nodes are currently running using
 ```
 rosnode list
 ```
+
 >**Note**: Assuming you haven't run any other nodes, you should see that just [rosout]() is running. This node is always running as it collects and logs nodes' debugging output.
 
 We can get specific information about a node by using
 ```
 rosnode info <node_name>
 ```
->Try running the `rosnode info` command for the `/rosout` node. You should see something like this
->```
->------------------------------------------------------------------------
->Node [/rosout]
->Publications:
-> * /rosout_agg [rosgraph_msgs/Log]
->
->Subscriptions:
-> * /rosout [unknown type]
->
->Services:
-> * /rosout/get_loggers
-> * /rosout/set_logger_level
->
->contacting node http://machine_name:54614/ ...
->Pid: 5092
->```
 
-### Using `rosrun`
-The [rosrun](http://wiki.ros.org/rosbash#rosrun) tool can be used to run a node within a package (without having to know the package path).
+### Using [rosrun](http://wiki.ros.org/rosbash#rosrun)
+The `rosrun` tool can be used to run a node within a package (without having to know the package path).
 
 To do so, use
 ```
 rosrun <package_name> <node_name>
 ```
->**Note:** We typically use a new terminal for each node.
-
->In a new terminal, try running the "TurtleBot" simulator, using
->```
->rosrun turtlesim turtlesim_node
->```
-> You can verify that it is up using
->```
-> rosnode ping turtlesim_node
->```
 
 ## Next Steps
 At this point, you should have a basic idea of the ROS architecture and should be ready to continue with SLAM. However, we barely scratched the surface of everything ROS has to offer. We have provided some additional resources below if you wish to learn more.

@@ -44,12 +44,12 @@ sudo apt-get install ros-<distribution>-<package>
 >For the remainder of these tutorials, we will assume you have all the packages from this set. If you do not do this, you may have to manually install some packages later.
 
 ### Setting Up Your ROS Environment
-Next, you will need to setup the shell to access these ROS packages. To do this, run
+Next, you will need to set up the shell to access these ROS packages. To do this, run
 ```
 source /opt/ros/<distribution>/setup.bash
 ```
 
-> **Note:** This is referred to as *sourcing your environment*. You will have to source your environment for each new shell you open, unless you add the above command to your `.bashrc` file.
+> **Note:** This is referred to as *sourcing your environment*. You will have to source your environment for each new shell you open unless you add the above command to your `.bashrc` file.
 >
 >You can do this manually, or by running
 >```
@@ -57,7 +57,7 @@ source /opt/ros/<distribution>/setup.bash
 >source ~/.bashrc
 >```
 
-You can verify that your environment variables have been setup correctly by running
+You can verify that your environment variables have been set up correctly by running
 ```
 printenv | grep ROS
 ```
@@ -75,22 +75,22 @@ cd ~/<workspace_name>/
 catkin_make
 ```
 
+### Building the Catkin Workspace
+We can now build any packages in the workspace by running
+```
+cd ~/<workspace_name>
+catkin_make
+```
+>**Note**: At this point, you probably will not have any packages within your workspace.
+
+You should notice a directory called `devel` within your workspace. This directory will have a similar structure to your `src` directory and will contain a setup file which you must source using
+```
+source ~/catkin_ws/devel/setup.bash
+```
+
 ### Navigating the Workspace
 Typically, your ROS code will be spread across multiple packages.
 
 Navigating with command-line tools such as `ls` and `cd` can be very tedious which is why ROS provides tools to help you.
 
 Most of these tools are contained within the [rosbash](http://wiki.ros.org/rosbash) package suite, which comes pre-installed with the default package set.
-
-We will go over a small subset of these tools for the purpose of these tutorials. Howev
-#### Using `rospack`
-The [rospack](http://wiki.ros.org/rospack) tool allows you to get information about packages. 
-
-For example, to find the location of a ROS package, you can use
-```
-rospack find <package_name>
-```
-#### Using `roscd`
-Another tool is called `roscd`, which allows you to change directories directly to a ROS package using
-```
-roscd <location_name</sub_dir>>

@@ -94,3 +94,6 @@ Typically, your ROS code will be spread across multiple packages.
 Navigating with command-line tools such as `ls` and `cd` can be very tedious which is why ROS provides tools to help you.
 
 Most of these tools are contained within the [rosbash](http://wiki.ros.org/rosbash) package suite, which comes pre-installed with the default package set.
+
+## Next Steps
+Now that you have installed and configured your ROS environment, you can try [Creating and Building a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package)

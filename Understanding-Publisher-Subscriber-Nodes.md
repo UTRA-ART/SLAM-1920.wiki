@@ -121,4 +121,4 @@ if __name__ == '__main__':
 Recall that we can build the node by [Building the ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package#building-the-catkin-package) in which it is contained.
 
 ### Running the Node
-Recall that we can [Run a node using rosrun](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#using-rosrun) or [create a launch file and run the node using roslaunch](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#using-roslaunch).
+Recall that we can [run a node using rosrun](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#using-rosrun) or [create a launch file and run the node using roslaunch](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#using-roslaunch).

@@ -62,7 +62,7 @@ You can verify that your environment variables have been set up correctly by run
 printenv | grep ROS
 ```
 
-## Creating a Catkin Workspace
+## Creating a ROS Workspace
 ROS uses the [catkin]() build system. This means that a ROS workspace is (under the hood) a catkin workspace.
 
 ### Creating a Catkin Workspace
@@ -88,7 +88,7 @@ You should notice a directory called `devel` within your workspace. This directo
 source ~/catkin_ws/devel/setup.bash
 ```
 
-### Navigating the Workspace
+### Using [rosbash](http://wiki.ros.org/rosbash)
 Typically, your ROS code will be spread across multiple packages.
 
 Navigating with command-line tools such as `ls` and `cd` can be very tedious which is why ROS provides tools to help you.

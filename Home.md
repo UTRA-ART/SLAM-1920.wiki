@@ -18,7 +18,10 @@ How the ROS architecture works.
 Once you have set up your system with ROS, you can begin to learn more about SLAM.
 
 ## Getting Started with SLAM
-(to add)
+Simultaneous Localization and Mapping (SLAM) is a computational problem of constructing or updating a map of an unknown environment while simultaneously keeping track of an agent's location within it. If you are unfamiliar with the SLAM theory, we have some tutorials below:
+
+1. [Understanding Probabilistic Robotics](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Probabilistic-Robotics):  
+Basic probability theory and how it is used within robotics.
 
 ## Additional Resources
 **General ROS and Technical Help**

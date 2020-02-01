@@ -84,7 +84,7 @@ catkin_make
 
 You should notice a directory called `devel` within your workspace. This directory will have a similar structure to your `src` directory and will contain a setup file which you must source using
 ```
-source ~/catkin_ws/devel/setup.bash
+source ~/<workspace_name>/devel/setup.bash
 ```
 
 ### Using [rosbash](http://wiki.ros.org/rosbash)

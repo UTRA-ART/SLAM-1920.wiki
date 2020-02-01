@@ -1,7 +1,9 @@
 Welcome to the SLAM wiki. You can find everything you need to know about our team right here.
 
 ## Getting Started with ROS
-Our robot code is developed using the [Robot Operating System](http://wiki.ros.org/) (ROS). if you are unfamiliar with ROS and/or require help setting it up, we have some tutorials below:
+Our robot code is developed using the Robot Operating System (ROS). if you are unfamiliar with ROS and/or require help setting it up, we have some tutorials below:
+
+> **Disclaimer**: These tutorials heavily borrow from the [official ROS Wiki](http://wiki.ros.org/).
 
 1. [Setting Up Your Operating System]():  
 How to dual-boot Linux with Windows or Mac OS.

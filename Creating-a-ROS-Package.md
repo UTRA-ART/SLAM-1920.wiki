@@ -12,7 +12,7 @@ For a package to be considered a catkin package it must meet a few requirements:
 
 - The package must contain a `CMakeLists.txt` file which uses catkin.
 
-- The package must be contained within its own seperate folder, i.e., there can be no nesting of packages, or multiple packages sharing the same directory.
+- The package must be contained within its own separate folder, i.e., there can be no nesting of packages, or multiple packages sharing the same directory.
 
 An empty package would have the following structure
 ```
@@ -21,7 +21,7 @@ my_package/
   package.xml
 ```
 ### Creating a New Catkin Package
-To create a new catkin package, first navigate to the source folder of the catkin workspace you wish to use
+To create a new catkin package, first, navigate to the source folder of the catkin workspace you wish to use
 ```
 cd ~/<workspace_name>/src
 ```
@@ -58,15 +58,15 @@ These dependencies should be specified within the package manifest.
 
 Packages can have four types of dependencies:
 
-- **Build Tool Dependencies** specify build system tools which this package needs to build itself. Typically the only build tool needed is catkin.
+- **Build Tool Dependencies** specify build system tools that this package needs to build itself. Typically the only build tool needed is catkin.
 
 - **Build Dependencies** specify which packages are needed to build this package. This is the case when any file from these packages is required at build time.
 
-- **Run Dependencies** specify which packages are needed to run code in this package, or build libraries against this package.
+- **Run Dependencies** specify which packages are needed to run code in this package or build libraries against this package.
 
 - **Test Dependencies** specify only additional dependencies for unit tests. They should never duplicate any dependencies already mentioned as build or run dependencies.
 
-Sometimes the direct depencies may themselves have dependencies. We refer to these as indirect dependencies.
+Sometimes the direct dependencies may themselves have dependencies. We refer to these as indirect dependencies.
 
 We can view all (direct and indirect) dependencies of a package using
 ```

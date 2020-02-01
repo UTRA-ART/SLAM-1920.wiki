@@ -14,6 +14,9 @@ How the ROS architecture works.
 
 Once you have set up your system with ROS, you can begin to learn more about SLAM.
 
+## Getting Started with SLAM
+(to add)
+
 ## Additional Resources
 **General ROS and Technical Help**
 * [Creating a rospy package](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-ROS-Package-that-uses-Python-Scripts)

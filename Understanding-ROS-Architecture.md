@@ -21,7 +21,7 @@ These client libraries allow for nodes to be written in different languages. ROS
 ### Node Types
 Nodes can be of one of the following two types:
 
-- **Publisher/Subscriber Nodes**: These nodes write data (publish) or read data (subscribe) to a specific channel (called a topic). To learn more see [Understanding ROS Topics](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Topics).
+- **Publisher/Subscriber Nodes**: These nodes write data (publish) or read data (subscribe) to a specific channel (called a topic). To learn more see [Understanding Publisher/Subscriber Nodes](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Publisher-Subscriber-Nodes).
 
 - **Service Nodes**: These nodes provide a  service to other nodes using requests/responses. To learn more see [Understanding ROS Requests/Responses]().
 

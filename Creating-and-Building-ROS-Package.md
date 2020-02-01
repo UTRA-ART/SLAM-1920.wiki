@@ -14,12 +14,13 @@ For a package to be considered a catkin package it must meet a few requirements:
 
 - The package must be contained within its own separate folder, i.e., there can be no nesting of packages, or multiple packages sharing the same directory.
 
-An empty package would have the following structure
-```
-my_package/
-  CMakeLists.txt
-  package.xml
-```
+> **Note:** An empty package would have the following structure
+>```
+>my_package/
+>  CMakeLists.txt
+>  package.xml
+>```
+
 ### Creating a New Catkin Package
 To create a new catkin package, first, navigate to the source folder of the catkin workspace you wish to use
 ```
@@ -48,8 +49,11 @@ Do not forget to source the `setup.bash` by running
 source ~/catkin_ws/devel/setup.bash
 ```
 
-### Package Dependencies
-When using `catkin_create_pkg` earlier, a few package dependencies were provided. These so-called direct dependencies can now be reviewed with the `rospack` tool.
+### Using [rospack]()
+The `rospack` tool allows us to get information about packages.
+
+#### Finding Package Dependencies
+When using `catkin_create_pkg` earlier, a few package dependencies were provided. These so-called direct dependencies can now be reviewed with the `depends1` command.
 ```
 rospack depends1 <package_name> 
 ```

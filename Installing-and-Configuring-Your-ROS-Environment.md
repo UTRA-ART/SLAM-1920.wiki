@@ -81,7 +81,6 @@ We can now build any packages in the workspace by running
 cd ~/<workspace_name>
 catkin_make
 ```
->**Note**: At this point, you probably will not have any packages within your workspace.
 
 You should notice a directory called `devel` within your workspace. This directory will have a similar structure to your `src` directory and will contain a setup file which you must source using
 ```

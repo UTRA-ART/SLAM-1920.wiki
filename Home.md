@@ -3,13 +3,16 @@ Welcome to the SLAM wiki. You can find everything you need to know about our tea
 ## Getting Started with ROS
 Our robot code is developed using the [Robot Operating System](http://wiki.ros.org/) (ROS). if you are unfamiliar with ROS and/or require help setting it up, we have some tutorials below:
 
-1.  [Installing and Configuring Your ROS Environment](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment):  
+1. [Setting Up Your Operating System]():  
+How to dual-boot Linux with Windows or Mac OS.
+
+2.  [Installing and Configuring Your ROS Environment](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment):  
 How to install ROS and configure the ROS environment for development.
 
-2. [Creating and Building a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package):  
+3. [Creating and Building a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package):  
 How to create a ROS package using `catkin_create_pkg` and build it using `catkin_make`.
 
-3. [Understanding ROS Architecture](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture):  
+4. [Understanding ROS Architecture](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture):  
 How the ROS architecture works.
 
 Once you have set up your system with ROS, you can begin to learn more about SLAM.

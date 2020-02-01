@@ -25,7 +25,7 @@ Nodes can be of one of the following two types:
 
 - **Service Nodes**: These nodes provide a  service to other nodes using requests/responses. To learn more see [Understanding ROS Requests/Responses]().
 
-## The `roscore` Node
+## The [roscore](http://wiki.ros.org/roscore) Node
 The `roscore` node is a special node responsible for managing other nodes. This is always the first node you should run, which you can do using
 ```
 roscore

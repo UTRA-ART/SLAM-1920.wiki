@@ -9,7 +9,7 @@ How to install ROS and configure the ROS environment for development.
 2. [Creating and Building a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package):  
 How to create a ROS package using `catkin_create_pkg` and build it using `catkin_make`.
 
-3. [Understanding ROS Nodes, Topics, and Messages]():  
+3. [Understanding ROS Nodes, Topics, and Messages](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Nodes,-Topics,-and-Messages):  
 How nodes use messages to communicate with each other through topics.
 
 4. [Writing a Publisher and Subscriber]():  

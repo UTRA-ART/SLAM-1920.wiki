@@ -6,16 +6,16 @@ Our robot code is developed using the [Robot Operating System](http://wiki.ros.o
 1.  [Installing and Configuring Your ROS Environment](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment):  
 How to install ROS and configure the ROS environment for development.
 
-2. [Creating and Building a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-ROS-Package):  
+2. [Creating and Building a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package):  
 How to create a ROS package using `catkin_make` and build it using `catkin_build`.
 
 3. [Understanding ROS Nodes, Topics, and Messages]():  
-How nodes use messages communicate with each other through topics.
+How nodes use messages to communicate with each other through topics.
 
 4. [Writing a Publisher and Subscriber]():  
 How to write a publisher and subscriber.
 
-Once you have setup your system with ROS, you can begin to learn more about SLAM.
+Once you have set up your system with ROS, you can begin to learn more about SLAM.
 
 ## Additional Resources
 **General ROS and Technical Help**

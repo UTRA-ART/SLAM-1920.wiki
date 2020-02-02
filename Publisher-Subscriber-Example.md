@@ -112,9 +112,10 @@ To run the nodes, we suggest you open up 3 separate terminals, and do the follow
 
         [INFO] [1580610805.695598]: /subscriber_example I heard Hello 1580610805.3
 
-### Creating a Launch File
-This is kind of annoying to do every time, so let us create a launch file to make things easier.
+## Creating and Running a Launch File
+Having to launch all these nodes separately every time is tedious, so let us create a launch file to make things easier.
 
+### Creating the Launch File
 First, in a new terminal, navigate back to the package directory and create a folder called `launch`
 ```
 cd ~/tutorial-ws/src/tutorial_package/
@@ -135,8 +136,28 @@ cd ~/tutorial-ws/src/tutorial_package/
 catkin_make
 source ../../devel/setup.bash
 ```
+
+### Running the Launch File
 You can now run the nodes using
 ```
 roslaunch tutorial_package publisher_subscriber_example.launch
 ```
 >**Note:** `roslaunch` will automatically start `roscore` if it hasn't already been started.
+
+Let's use `rqt_graph` and `rqt_console` to view information about the system.
+
+In a new terminal, run
+```
+rqt_graph
+```
+
+You should see the `rqt` graph window with the following system graph:
+![](test)
+
+Now, in another terminal, run
+```
+rqt_console
+```
+
+The `rqt` console window should open. Within it, you should see a logging section with logs similar to these
+![](test)

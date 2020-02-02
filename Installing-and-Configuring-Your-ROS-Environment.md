@@ -39,7 +39,7 @@ sudo apt-get install ros-<distribution>-<package>
 ```
 > **Note:** To start, we recommend you install the default set of packages for your distribution using
 > ```
->apt-cache search ros-<distribution>-full-desktop
+>sudo apt-get install ros-<distribution>-desktop-full
 >```
 >For the remainder of these tutorials, we will assume you have all the packages from this set. If you do not do this, you may have to manually install some packages later.
 
@@ -49,18 +49,25 @@ Next, you will need to set up the shell to access these ROS packages. To do this
 source /opt/ros/<distribution>/setup.bash
 ```
 
-> **Note:** This is referred to as *sourcing your environment*. You will have to source your environment for each new shell you open unless you add the above command to your `.bashrc` file.
+> **Note:** This is referred to as "sourcing the environment".
 >
->You can do this manually, or by running
+>Each time you open a shell, you will have to source the environment within that shell to use ROS.
+>
+>To avoid this, you can add the command to your `.bashrc` file, so that it is automatically run whenever you open a new shell. You can add it manually, or by running
 >```
 >echo "source /opt/ros/<distribution>/setup.bash" >> ~/.bashrc
 >source ~/.bashrc
 >```
 
-You can verify that your environment variables have been set up correctly by running
-```
-printenv | grep ROS
-```
+>**Note:** You can verify that the environment variables have been set up correctly by running
+>```
+>printenv | grep ROS
+>```
+> You should see something like
+>```
+>
+>```
+>If not, you should verify that you have sourced the environment.
 
 ## Creating a ROS Workspace
 ROS uses the [catkin]() build system. This means that a ROS workspace is (under the hood) a catkin workspace.

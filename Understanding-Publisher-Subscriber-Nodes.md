@@ -1,6 +1,6 @@
 # Understanding Publisher/Subscriber Nodes
 In this part of the tutorial, you will understand how publisher/subscriber nodes work.
->**Note:** Make sure you have completed up to the [Client Libraries](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#client-libraries) section.
+>**Note:** Make sure you already understand what [client libraries](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#client-libraries) are.
 
 A **publisher** is any node that publishes (i.e., writes) messages to a topic. A **subscriber** is any node that subscribes to (i.e., reads) messages from a topic.
 
@@ -28,9 +28,7 @@ We can view more details about a particular message type using the `show` comman
 ros_msg show <message_type>
 ```
 ## Writing a Publisher and Subscriber
-First, if you haven't already done so, create a ROS workspace (see [Creating a ROS Workspace](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment#creating-a-ros-workspace) for instructions on how).
-
-Next, within your ROS workspace, create a ROS package (see [Creating a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package#creating-a-catkin-package) for instructions on how).
+First, if you haven't already done so, [creating a ROS workspace](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment#creating-a-ros-workspace). Next, within your ROS workspace, [create a ROS package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package#creating-a-catkin-package).
 
 Now, make sure you are within your package directory.
 ```
@@ -42,7 +40,7 @@ mkdir scripts
 cd scripts
 ```
 ### Creating the Node
-We wil be using Python (via `rospy`) to create the node.
+We will be using Python (via `rospy`) to create the node.
 
 First, create a new Python file, and add the following:
 ```
@@ -119,7 +117,7 @@ if __name__ == '__main__':
         pass
 ```
 ### Building the Node
-Recall that we can build the node by [Building the ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package#building-the-catkin-package) in which it is contained.
+Recall that we can build the node by [building the entire ROS package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package#building-the-catkin-package) in which it is contained.
 
 ### Running the Node
 Recall that we can [run a node using rosrun](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#using-rosrun) or [create a launch file and run the node using roslaunch](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#using-roslaunch).
@@ -128,7 +126,7 @@ Recall that we can [run a node using rosrun](https://github.com/UTRA-ART/SLAM/wi
 > chmod +x <file_name>
 >``` 
 
-### Publisher/Subscriber Example
-See [Publisher/Subscriber Example](https://github.com/UTRA-ART/SLAM/wiki/Publisher-Subscriber-Example) for a step-by-step example on creating a publisher node and a subscriber node.
 ## Next Steps
-Now that you understand how publisher/subscriber nodes work, you should try [Understanding Service Nodes]().
+We have provided a [step-by-step example](https://github.com/UTRA-ART/SLAM/wiki/Publisher-Subscriber-Example) of creating a publisher and subscriber that communicate with each other. We highly recommend you try this yourself.
+
+If you feel comfortable with publisher/subscriber nodes, you can also try [understanding service nodes](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Service-Nodes).

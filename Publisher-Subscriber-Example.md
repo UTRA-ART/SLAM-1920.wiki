@@ -5,7 +5,7 @@ In this part of the tutorial, we provide a step-by-step walkthrough on creating 
 
 ## Setup
 If you haven't already, you will need to [create a ROS workspace](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment#creating-a-ros-workspace) to work in. You will also need to [create a ROS package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package#creating-a-catkin-package) within that workspace.
->**Note**: For this tutorial, we will assume your package is named `tutorial`.
+>**Note**: For this tutorial, we will assume your workspace is called `tutorial-ws` package is named `tutorial-pkg`.
 
 Create a folder within the `src` directory of your package, called `scripts`. This is where we will store the scripts that define our nodes.
 >**Note**: We don't necessarily have to call the directory `scripts`. In fact, you don't even need to store the nodes in a separate directory. However, this is considered good practice.
@@ -81,7 +81,7 @@ If you have followed the above steps, you should now have a workspace with a pac
 
 You must now rebuild and re-source the package.
 ```
-cd ../../
+cd ~/tutorial-ws/
 catkin_make
 source ./devel/setup.bash
 ```
@@ -126,21 +126,21 @@ cd launch
 Create a file called `launch_publisher_subscriber_example.launch` within the `launch` directory, and add the following contents
 ```xml
 <launch>
-    <node pkg="tutorial_package" name="talker" type="publisher_example.py"/>
-    <node pkg="tutorial_package" name="listener" type="subscriber_example.py"/>
+    <node pkg="tutorial-pkg" name="talker" type="publisher_example.py"/>
+    <node pkg="tutorial-pkg" name="listener" type="subscriber_example.py"/>
 </launch>
 ```
 Now, go back to the package directory and make and source the package
 ```
-cd ~/tutorial-ws/src/tutorial_package/
+cd ~/tutorial-ws/
 catkin_make
-source ../../devel/setup.bash
+source ./devel/setup.bash
 ```
 
 ### Running the Launch File
 You can now run the nodes using
 ```
-roslaunch tutorial_package publisher_subscriber_example.launch
+roslaunch tutorial-pkg publisher_subscriber_example.launch
 ```
 >**Note:** `roslaunch` will automatically start `roscore` if it hasn't already been started.
 

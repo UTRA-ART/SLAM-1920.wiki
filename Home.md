@@ -6,7 +6,7 @@ Our robot code is developed using the Robot Operating System (ROS). if you are u
 > **Disclaimer**: These tutorials heavily borrow from the [official ROS Wiki](http://wiki.ros.org/).
 
 1. [Setting Up Your Operating System](https://github.com/UTRA-ART/SLAM/wiki/Setting-Up-Your-Operating-System):  
-How to dual-boot Linux with Windows or Mac OS.
+How to dual-boot Ubuntu with Windows or macOS.
 
 2.  [Installing and Configuring Your ROS Environment](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment):  
 How to install ROS and configure the ROS environment for development.

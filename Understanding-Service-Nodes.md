@@ -2,7 +2,7 @@
 
 In this part of the tutorial, you will understand how service nodes work.
 
-Note: Make sure you have completed up to the [Client Libraries]() section.
+>**Note**: Make sure you already understand what [client libraries]() are.
 
 A **service node** is any node that accepts requests and provides responses.
 

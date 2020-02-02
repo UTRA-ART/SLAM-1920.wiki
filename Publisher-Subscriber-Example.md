@@ -161,3 +161,6 @@ rqt_console
 
 The `rqt` console window should open. Within it, you should see a logging section with logs similar to these
 ![](https://raw.githubusercontent.com/UTRA-ART/SLAM/master/docs/res/rqt_console_example.png)
+
+## Next Steps
+Now that you are comfortable with publisher/subscriber nodes, you can also try [understanding service nodes](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Service-Nodes).

@@ -63,4 +63,4 @@ We can view all (direct and indirect) dependencies of a package using
 rospack depends <package_name>
 ```
 ## Next Steps
-Now that you have created and built a ROS package, you should try [Understanding ROS Architecture](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture).
+Now that you have created and built a ROS package, you should make sure you [understand ROS architecture](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture).

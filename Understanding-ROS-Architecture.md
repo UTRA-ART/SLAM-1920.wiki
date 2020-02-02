@@ -19,7 +19,7 @@ Nodes can be of one of the following two types:
 
 - **Publisher/Subscriber Nodes**: These nodes write data (publish) or read data (subscribe) to a specific channel (called a topic). To learn more see [Understanding Publisher/Subscriber Nodes](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Publisher-Subscriber-Nodes).
 
-- **Service Nodes**: These nodes provide a  service to other nodes using requests/responses. To learn more see [Understanding ROS Requests/Responses]().
+- **Service Nodes**: These nodes provide a  service to other nodes using requests/responses. To learn more see [Understanding Service Nodes](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Service-Nodes).
 
 ## The [roscore](http://wiki.ros.org/roscore) Node
 The `roscore` node is a special node responsible for managing other nodes. This is always the first node you should run, which you can do using

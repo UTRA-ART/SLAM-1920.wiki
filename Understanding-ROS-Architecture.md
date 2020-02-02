@@ -1,6 +1,6 @@
 # Understanding ROS Architecture
 In this part of the tutorial, you will understand how the ROS architecture works.
->**Note:** Make sure you have completed the [Creating a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package) section.
+>**Note:** Make sure you are comfortable [creating and building ROS packages](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package).
 
 ## Nodes
 

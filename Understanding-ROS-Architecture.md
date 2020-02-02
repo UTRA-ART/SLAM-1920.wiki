@@ -2,10 +2,6 @@
 In this part of the tutorial, you will understand how the ROS architecture works.
 >**Note:** Make sure you have completed the [Creating a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package) section.
 
-For this part of the tutorial, we will be using a lightweight robot simulator called "TurtleBot". To install it, run
-```
-sudo apt-get install ros-<distribution>-ros-tutorials
-```
 ## Nodes
 
 A **node** is essentially an executable file within a ROS package.

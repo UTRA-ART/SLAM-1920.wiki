@@ -2,7 +2,7 @@
 
 In this part of the tutorial, you will learn how to install ROS and configure the ROS environment for development.
 
->**Note:** Make sure you have [set up your operating system], or are currently using running Ubuntu.
+>**Note:** Make sure you have [set up your operating system](https://github.com/UTRA-ART/SLAM/wiki/Setting-Up-Your-Operating-System), or are currently using running Ubuntu.
 
 ## Installing ROS
 

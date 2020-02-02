@@ -39,6 +39,8 @@ Within the package directory, create a directory to store our scripts in.
 mkdir scripts
 cd scripts
 ```
+>**Note**: We don't necessarily have to call the directory `scripts`. In fact, you don't even need to store the nodes in a separate directory. However, this is considered good practice.
+
 ### Creating the Node
 We will be using Python (via `rospy`) to create the node.
 

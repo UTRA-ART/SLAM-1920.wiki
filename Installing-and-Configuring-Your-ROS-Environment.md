@@ -99,6 +99,13 @@ source ~/<workspace_name>/devel/setup.bash
 ```
 >**Note:** You can add the command to your `.bashrc` file, so that it is automatically run whenever you open a new shell, however, you might need to modify it each time you change workspaces.
 
+### Building the Catkin Workspace
+Each time you make changes to your workspace, such as when you add new packages, or make changes to existing packages, you should re-build your workspace, and re-source its environment using
+```
+catkin_make
+source ~/<workspace_name>/devel/setup.bash
+```
+
 ### Using [rosbash](http://wiki.ros.org/rosbash)
 Typically, your ROS code will be spread across multiple packages.
 

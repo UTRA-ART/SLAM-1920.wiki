@@ -41,6 +41,8 @@ sudo apt-get install ros-<distribution>-<package>
 > ```
 >sudo apt-get install ros-<distribution>-desktop-full
 >```
+>This may take significant time to install.
+>
 >For the remainder of these tutorials, we will assume you have all the packages from this set. If you do not do this, you may have to manually install some packages later.
 
 ### Setting Up Your ROS Environment
@@ -81,6 +83,7 @@ mkdir -p ~/<workspace_name>/src
 cd ~/<workspace_name>/
 catkin_make
 ```
+You should notice a directory called `src` within your workspace.
 
 ### Building the Catkin Workspace
 We can now build any packages in the workspace by running
@@ -89,7 +92,7 @@ cd ~/<workspace_name>
 catkin_make
 ```
 
-You should notice a directory called `devel` within your workspace. This directory will have a similar structure to your `src` directory and will contain a setup file which you must source using
+You should notice a directory called `devel` within your workspace. This directory will have a similar structure to the `src` directory and will contain a setup file which you must source using
 ```
 source ~/<workspace_name>/devel/setup.bash
 ```

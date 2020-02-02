@@ -152,7 +152,7 @@ rqt_graph
 ```
 
 You should see the `rqt` graph window with the following system graph:
-![](test)
+![](https://raw.githubusercontent.com/UTRA-ART/SLAM/master/docs/res/rqt_graph_example.png)
 
 Now, in another terminal, run
 ```
@@ -160,4 +160,4 @@ rqt_console
 ```
 
 The `rqt` console window should open. Within it, you should see a logging section with logs similar to these
-![](test)
+![](https://raw.githubusercontent.com/UTRA-ART/SLAM/master/docs/res/rqt_console_example.png)

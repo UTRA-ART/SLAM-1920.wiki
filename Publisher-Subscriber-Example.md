@@ -76,7 +76,7 @@ chmod +x subscriber_example.py
 
 ## Building and Running the Nodes
 ### Building the Nodes
-If you have followed the above steps, you should now have a workspace with a package called `tutorial_package` which contains two executable files called `publisher_example.py` and `subscriber_example.py` within its `src` directory.
+If you have followed the above steps, you should now have a workspace called `tutorial-ws` with a package called `tutorial-pkg` which contains two executable files called `publisher_example.py` and `subscriber_example.py` within its `src` directory.
 >**Note:** For your convenience, we have provided the entire workspace for this example within the [tutorial branch](https://github.com/UTRA-ART/SLAM/tree/tutorial) of our repository.
 
 You must now rebuild and re-source the package.

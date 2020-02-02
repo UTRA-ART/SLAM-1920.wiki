@@ -107,4 +107,4 @@ Now, open 3 new terminals and do the following:
         [INFO] [1580610805.695598]: /subscriber_example I heard Hello 1580610805.3
 
 ---
-For your convenience, we have provided the entire workspace for this example here.
+For your convenience, we have provided the entire workspace for this example within the [tutorial branch](https://github.com/UTRA-ART/SLAM/tree/tutorial).

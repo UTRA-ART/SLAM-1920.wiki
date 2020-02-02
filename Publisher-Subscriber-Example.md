@@ -88,7 +88,7 @@ source ./devel/setup.bash
 
 And that's it!
 
-### Running the Nnodes
+### Running the Nodes
 To run the nodes, we suggest you open up 3 separate terminals, and do the following:
 
 1. In the first terminal, run `roscore` using

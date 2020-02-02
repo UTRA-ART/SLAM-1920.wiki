@@ -2,6 +2,8 @@
 
 In this part of the tutorial, you will learn how to install ROS and configure the ROS environment for development.
 
+>**Note:** Make sure you have [set up your operating system], or are currently using running Ubuntu.
+
 ## Installing ROS
 
 ### Choosing a ROS Distribution
@@ -114,4 +116,4 @@ Navigating with command-line tools such as `ls` and `cd` can be very tedious whi
 Most of these tools are contained within the [rosbash](http://wiki.ros.org/rosbash) package suite, which comes pre-installed with the default package set.
 
 ## Next Steps
-Now that you have installed and configured your ROS environment, you can try [Creating and Building a ROS Package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package).
+Now that you have installed and configured your ROS environment, you can [create and build a ROS package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package).

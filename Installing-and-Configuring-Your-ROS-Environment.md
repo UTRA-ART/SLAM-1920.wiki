@@ -67,7 +67,14 @@ source /opt/ros/<distribution>/setup.bash
 >```
 > You should see something like
 >```
->
+>ROS_ROOT=/opt/ros/kinetic/share/ros
+>ROS_PACKAGE_PATH=/opt/ros/kinetic/share
+>ROS_MASTER_URI=http://localhost:11311
+>ROS_PYTHON_VERSION=2
+>ROS_VERSION=1
+>ROSLISP_PACKAGE_DIRECTORIES=
+>ROS_DISTRO=kinetic
+>ROS_ETC_DIR=/opt/ros/kinetic/etc/ros
 >```
 >If not, you should verify that you have sourced the environment.
 
@@ -83,19 +90,14 @@ mkdir -p ~/<workspace_name>/src
 cd ~/<workspace_name>/
 catkin_make
 ```
-You should notice a directory called `src` within your workspace.
 
-### Building the Catkin Workspace
-We can now build any packages in the workspace by running
-```
-cd ~/<workspace_name>
-catkin_make
-```
+You should notice 3 directories within your workspace: `src`, `devel`, and `build`.
 
-You should notice a directory called `devel` within your workspace. This directory will have a similar structure to the `src` directory and will contain a setup file which you must source using
+Just like how you sourced the environment for ROS, you will also need to source the environment for your workspace. You can do this using
 ```
 source ~/<workspace_name>/devel/setup.bash
 ```
+>**Note:** You can add the command to your `.bashrc` file, so that it is automatically run whenever you open a new shell, however, you might need to modify it each time you change workspaces.
 
 ### Using [rosbash](http://wiki.ros.org/rosbash)
 Typically, your ROS code will be spread across multiple packages.

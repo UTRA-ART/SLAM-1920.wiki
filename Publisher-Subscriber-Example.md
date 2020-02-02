@@ -1,7 +1,7 @@
 # Publisher/Subscriber Example
 In this part of the tutorial, we provide a step-by-step walkthrough on creating a publisher and a subscriber.
 
->**Note:** Make sure you have completed the [Understanding Publisher/Subscriber Nodes](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Publisher-Subscriber-Nodes) section.
+>**Note:** Make sure you have a good understanding of [publisher/subscriber nodes](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Publisher-Subscriber-Nodes).
 
 ## Setup
 If you haven't already, you will need to [create a ROS workspace](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment#creating-a-ros-workspace) to work in. You will also need to [create a ROS package](https://github.com/UTRA-ART/SLAM/wiki/Creating-and-Building-ROS-Package#creating-a-catkin-package) within that workspace.
@@ -12,14 +12,14 @@ Create a folder within the `src` directory of your package, called `scripts`. Th
 
 ## Creating a Publisher
 Within the scripts folder, create a file called `publisher_example.py` with the following contents
-```
+```python
 #!/usr/bin/env python
 import rospy
 from std_msgs.msg import String
 
 def publisher_example():
     rospy.init_node('publisher_example')
-    pub = rospy.Publisher('chatter', String)
+    pub = rospy.Publisher('chatter', String, queue_size = 10)
     rate = rospy.Rate(10)
 
     while not rospy.is_shutdown():
@@ -45,7 +45,7 @@ chmod +x publisher_example.py
 
 ## Creating a Subscriber
 Within the scripts folder, create a file called `subscriber_example.py` with the following contents
-```
+```python
 #!/usr/bin/env python
 import rospy
 from std_msgs.msg import String
@@ -74,16 +74,22 @@ Once you have created the script, you will need to make it an executable. To do 
 chmod +x subscriber_example.py
 ```
 
-## Running the Nodes
+## Building and Running the Nodes
+### Building the Nodes
+If you have followed the above steps, you should now have a workspace with a package called `tutorial_package` which contains two executable files called `publisher_example.py` and `subscriber_example.py` within its `src` directory.
+>**Note:** For your convenience, we have provided the entire workspace for this example within the [tutorial branch](https://github.com/UTRA-ART/SLAM/tree/tutorial) of our repository.
 
-Now that you have created the publisher and subscriber, you should rebuild and source the package
+You must now rebuild and re-source the package.
 ```
 cd ../../
 catkin_make
 source ./devel/setup.bash
 ```
 
-Now, open 3 new terminals and do the following:
+And that's it!
+
+### Running the Nnodes
+To run the nodes, we suggest you open up 3 separate terminals, and do the following:
 
 1. In the first terminal, run `roscore` using
 
@@ -106,5 +112,31 @@ Now, open 3 new terminals and do the following:
 
         [INFO] [1580610805.695598]: /subscriber_example I heard Hello 1580610805.3
 
----
-For your convenience, we have provided the entire workspace for this example within the [tutorial branch](https://github.com/UTRA-ART/SLAM/tree/tutorial).
+### Creating a Launch File
+This is kind of annoying to do every time, so let us create a launch file to make things easier.
+
+First, in a new terminal, navigate back to the package directory and create a folder called `launch`
+```
+cd ~/tutorial-ws/src/tutorial_package/
+mkdir launch
+cd launch
+```
+
+Create a file called `launch_publisher_subscriber_example.launch` within the `launch` directory, and add the following contents
+```xml
+<launch>
+    <node pkg="tutorial_package" name="talker" type="publisher_example.py"/>
+    <node pkg="tutorial_package" name="listener" type="subscriber_example.py"/>
+</launch>
+```
+Now, go back to the package directory and make and source the package
+```
+cd ~/tutorial-ws/src/tutorial_package/
+catkin_make
+source ../../devel/setup.bash
+```
+You can now run the nodes using
+```
+roslaunch tutorial_package publisher_subscriber_example.launch
+```
+>**Note:** `roslaunch` will automatically start `roscore` if it hasn't already been started.

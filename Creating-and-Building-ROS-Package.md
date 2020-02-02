@@ -33,7 +33,7 @@ catkin_create_pkg <package_name> [dependency1] [dependency2]
 Your package may or may not have some dependencies - these arguments are optional.
 
 ## Building the Catkin Package
-You can build the catkin package by [Building the Catkin Workspace](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment#building-the-catkin-workspace) in which it is contained.
+You can build the catkin package by [building the catkin workspace](https://github.com/UTRA-ART/SLAM/wiki/Installing-and-Configuring-Your-ROS-Environment#building-the-catkin-workspace) in which it is contained.
 
 ### Using [rospack]()
 The `rospack` tool allows us to get information about packages.

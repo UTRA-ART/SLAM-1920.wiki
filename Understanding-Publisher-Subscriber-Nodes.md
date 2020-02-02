@@ -56,18 +56,18 @@ import rospy
 ```
 We can now initialize the node using
 ```python
-rospy.init_node('<node_name>')
+rospy.init_node('node_name')
 ```
 Recall that a node can be a publisher, subscriber, or both. In fact, a node can publish and subscribe to as many topics as needed.
 
 #### Adding a Publisher Interface
 A node publishes to a topic using a publisher interface. In Python, this is done using
 ```python
-pub = rospy.Publisher('<topic_name>', <msg_type>)
+pub = rospy.Publisher('topic_name', msg_type)
 ```
 To publish data, we can use
 ```python
-pub.publish(<data>)
+pub.publish(data)
 ```
 A publisher (in Python) typically uses the following flow:
 ```python
@@ -75,13 +75,13 @@ A publisher (in Python) typically uses the following flow:
 import rospy
 
 def publisher():
-    rospy.init_node('<node_name>')
-    pub = rospy.Publisher('<topic_name>', <msg_type>)
-    rate = rospy.Rate(<publications_per_second>)
+    rospy.init_node('node_name')
+    pub = rospy.Publisher('topic_name', msg_type)
+    rate = rospy.Rate(publications_per_second)
 
     while not rospy.is_shutdown():
-        data = ???
-        pub.publish(<data>)
+        data = ??? #get data/
+        pub.publish(data)
         rate.sleep()
 
 if __name__ == '__main__':
@@ -92,11 +92,11 @@ if __name__ == '__main__':
 ```
 
 #### Adding a Subscriber Interface
-A node subscribes to a topic using a subscriber inferface. In Python, this is done using
+A node subscribes to a topic using a subscriber interface. In Python, this is done using
 ```python
-sub = rospy.Subscriber('<topic_name>', <msg_tpye>, <callback_function>)
+sub = rospy.Subscriber('topic_name', msg_type, callback_function)
 ```
-The data recieved can be processed within the callback function specified.
+The data received can be processed within the callback function specified.
 
 A subscriber (in Python) typically uses the following flow:
 ```python
@@ -104,11 +104,11 @@ A subscriber (in Python) typically uses the following flow:
 import rospy
 
 def callback_fnc(data):
-  #do something with the data.
+  ??? #do something with the data
 
 def subscriber():
-    rospy.init_node('<node_name>')
-    sub = rospy.Subscriber('<topic_name>', <msg_type>, callback_fnc)
+    rospy.init_node('node_name')
+    sub = rospy.Subscriber('topic_name', msg_type, callback_fnc)
     
     rospy.spin()
 

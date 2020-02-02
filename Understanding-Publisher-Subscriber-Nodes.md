@@ -7,7 +7,7 @@ A **publisher** is any node that publishes (i.e., writes) messages to a topic. A
 ## Topics and Messages
 You should think of a topic as kind of like a public channel for communication about a literal topic. Each topic is associated with a particular type of message, whose structure is defined in a `.msg` file, associated with the topic.
 
-### Using [rostopic]()
+### Using [rostopic](http://wiki.ros.org/rostopic)
 The `rostopic` tool has several useful commands for working with topics.
 
 We can view the messages going through a particular topic by running the `echo` command:
@@ -20,7 +20,7 @@ We can view the message type associated with a topic using the `type` command
 rostopic type <topic>
 ```
 
-### Using [rosmsg]()
+### Using [rosmsg](http://wiki.ros.org/rosmsg)
 The `rosmsg` tool has several useful commands for working with messages.
 
 We can view more details about a particular message type using the `show` command
@@ -48,7 +48,7 @@ First, create a new Python file, and add the following:
 ```
 #!/usr/bin/env python
 ```
->**Note:** The above line is called a [shebang]() and is needed for the executable to be recognized as Python.
+>**Note:** The above line is called a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) and is needed for the executable to be recognised as Python.
 
 Next, import `rospy`.
 ```
@@ -67,7 +67,7 @@ pub = rospy.Publisher('<topic_name>', <msg_type>)
 ```
 To publish data, we can use
 ```
-pub.publish(...)
+pub.publish(<data>)
 ```
 A publisher (in Python) typically uses the following flow:
 ```
@@ -77,10 +77,11 @@ import rospy
 def publisher():
     rospy.init_node('<node_name>')
     pub = rospy.Publisher('<topic_name>', <msg_type>)
-    rate = rospy.Rate(10) #10 Hz.
+    rate = rospy.Rate(<publications_per_second>)
 
     while not rospy.is_shutdown():
-        pub.publish(???)
+        data = ???
+        pub.publish(<data>)
         rate.sleep()
 
 if __name__ == '__main__':
@@ -109,7 +110,7 @@ def subscriber():
     rospy.init_node('<node_name>')
     sub = rospy.Subscriber('<topic_name>', <msg_type>, callback_fnc)
     
-    rospy.spin() #listen for data.
+    rospy.spin()
 
 if __name__ == '__main__':
     try:
@@ -122,6 +123,12 @@ Recall that we can build the node by [Building the ROS Package](https://github.c
 
 ### Running the Node
 Recall that we can [run a node using rosrun](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#using-rosrun) or [create a launch file and run the node using roslaunch](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture#using-roslaunch).
+>**Note:** You will need to make your files executable by running
+>```
+> chmod +x <file_name>
+>``` 
 
+### Publisher/Subscriber Example
+See [Publisher/Subscriber Example](https://github.com/UTRA-ART/SLAM/wiki/Publisher-Subscriber-Example) for a step-by-step example on creating a publisher node and a subscriber node.
 ## Next Steps
 Now that you understand how publisher/subscriber nodes work, you should try [Understanding Service Nodes]().

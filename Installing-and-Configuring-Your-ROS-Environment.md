@@ -10,7 +10,7 @@ There are typically multiple distributions of ROS supported at any one time. You
 Once you have selected your distribution, you will need to install it.
 
 ### Setting Up Your Ubuntu Environment
-First, make sure that your Ubuntu configuration is set to allow access to the "restricted", "universe", and "multiverse" repositories. You can follow the [Ubuntu Repositories Guide](https://help.ubuntu.com/community/Repositories/Ubuntu) for instructions on how to do this.
+First, make sure that your Ubuntu configuration is set to allow access to the "restricted", "universe", and "multiverse" repositories. This should be the case by default, but if not, you can follow the [Ubuntu Repositories Guide](https://help.ubuntu.com/community/Repositories/Ubuntu) for instructions on how to do so.
 
 Next, configure your `sources.list` file to accept software from packages.ros.org. You can do this manually, or by running
 ```

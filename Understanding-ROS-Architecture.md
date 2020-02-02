@@ -105,7 +105,7 @@ rosrun rqt_logger_level rqt_logger_level
 ```
 
 ## Next Steps
-At this point, you should have a basic idea of the ROS architecture and should be ready to continue with SLAM. However, we barely scratched the surface of everything ROS has to offer. We have provided some additional resources below if you wish to learn more.
+You should now have a basic understanding of programming within ROS. However, it should be noted that we have barely scratched the surface on everything ROS has to offer. If you wish to learn more, we have provided a few additional resources below.
 
 ### Additional Resources
 If you are looking to learn ROS in-depth from scratch, we suggest reading  [A Gentle Introduction to ROS](https://www.cse.sc.edu/~jokane/agitr/) by Jason M. O'Kane.

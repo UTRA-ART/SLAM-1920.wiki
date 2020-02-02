@@ -45,32 +45,32 @@ cd scripts
 We will be using Python (via `rospy`) to create the node.
 
 First, create a new Python file, and add the following:
-```
+```python
 #!/usr/bin/env python
 ```
 >**Note:** The above line is called a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) and is needed for the executable to be recognised as Python.
 
 Next, import `rospy`.
-```
+```python
 import rospy
 ```
 We can now initialize the node using
-```
+```python
 rospy.init_node('<node_name>')
 ```
 Recall that a node can be a publisher, subscriber, or both. In fact, a node can publish and subscribe to as many topics as needed.
 
 #### Adding a Publisher Interface
 A node publishes to a topic using a publisher interface. In Python, this is done using
-```
+```python
 pub = rospy.Publisher('<topic_name>', <msg_type>)
 ```
 To publish data, we can use
-```
+```python
 pub.publish(<data>)
 ```
 A publisher (in Python) typically uses the following flow:
-```
+```python
 #!/usr/bin/env python
 import rospy
 
@@ -93,13 +93,13 @@ if __name__ == '__main__':
 
 #### Adding a Subscriber Interface
 A node subscribes to a topic using a subscriber inferface. In Python, this is done using
-```
+```python
 sub = rospy.Subscriber('<topic_name>', <msg_tpye>, <callback_function>)
 ```
 The data recieved can be processed within the callback function specified.
 
 A subscriber (in Python) typically uses the following flow:
-```
+```python
 #!/usr/bin/env python
 import rospy
 

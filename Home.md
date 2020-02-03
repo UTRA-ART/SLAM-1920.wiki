@@ -28,15 +28,21 @@ Our sub-team actually handles two logistical components of our robot(s): SLAM, a
 If you are unfamiliar with SLAM and/or navigation, we have some notes that go into the topics a bit deeper:
 
 1. [What is SLAM?](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Probabilistic-Robotics):  
-A basic high-level overview of the SLAM problem.
+An overview of the SLAM problem.
 
 2. [What is Navigation?]()  
-A basic high-level overview of the navigation problem.
+An overview of the navigation problem.
 
 ## SLAM and Navigation on ROS
 ### General ROS and Technical Help
+* [What is Odometry?](https://github.com/UTRA-ART/SLAM/wiki/Odometry---General-Information):  
+An overview of the odometry process.
+* [Odometry in ROS](https://github.com/UTRA-ART/SLAM/wiki/Odometry---Configuring-with-ROS):  
+How to perform odometry in ROS.
+
+
 #### On Simulation
-A lot of our coding is done in simulation. Tutorials specific to simulation can be found below:
+Tutorials specific to simulation can be found below:
 
 * [Modelling the Robot](https://github.com/UTRA-ART/SLAM/wiki/Model-the-Robot):  
 A basic overview of how to model a robot for simulation.
@@ -53,11 +59,6 @@ There are several pre-existing SLAM and navigation ROS packages, thus we cannot 
 
 
 ## Additional Resources
-**General ROS and Technical Help**
-* [Odometry - General Information](https://github.com/UTRA-ART/SLAM/wiki/Odometry---General-Information)
-* [Odometry - Configuring with ROS](https://github.com/UTRA-ART/SLAM/wiki/Odometry---Configuring-with-ROS)
-
-**Creating and Using Our Packages**
 * [Husky Navigation Stack](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-Package-for-using-the-Navigation-Stack)
 * [Sending Goals to move_base](https://github.com/UTRA-ART/SLAM/wiki/Programmatically-Sending-Goals-to-move_base)
 * [AMCL against a static map](https://github.com/UTRA-ART/SLAM/wiki/AMCL-(localization)-against-a-static-map)

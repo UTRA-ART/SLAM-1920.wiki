@@ -1,4 +1,5 @@
-Welcome to the SLAM wiki. You can find everything you need to know about our team right here.
+Welcome to the SLAM wiki.
+>The information here is intended to help you get started with our project(s). More in-depth documentation can be found at [utra-art.github.io/SLAM/](https://utra-art.github.io/SLAM/).
 
 ## Getting Started with ROS
 Our robot code is developed using the Robot Operating System (ROS). if you are unfamiliar with ROS and/or require help setting it up, we have some tutorials below:
@@ -17,18 +18,36 @@ How to create a ROS package using `catkin_create_pkg` and build it using `catkin
 4. [Understanding ROS Architecture](https://github.com/UTRA-ART/SLAM/wiki/Understanding-ROS-Architecture):  
 How the ROS architecture works.
 
-Once you have set up your system with ROS, you can begin to learn more about SLAM.
+## Getting Started with SLAM and Navigation
+Our sub-team actually handles two logistical components of our robot(s): SLAM, and Navigation
 
-## Getting Started with SLAM
-Simultaneous Localization and Mapping (SLAM) is a computational problem of constructing or updating a map of an unknown environment while simultaneously keeping track of an agent's location within it. If you are unfamiliar with the SLAM theory, we have some tutorials below:
+1. Simulatenous Localization and Mapping (SLAM) refers to constructing or updating a map of an unknown environment while simultaneously keeping track of the robot's location within it.
 
-1. [Understanding Probabilistic Robotics](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Probabilistic-Robotics):  
-Basic probability theory and how it is used within robotics.
+2. Navigation refers to planning a path to take to reach a destination, given a map, and the robot's current location.
+
+If you are unfamiliar with SLAM and/or navigation, we have some notes that go into the topics a bit deeper:
+
+1. [What is SLAM?](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Probabilistic-Robotics):  
+A basic high-level overview of the SLAM problem.
+
+2. [What is Navigation?]()  
+A basic high-level overview of the navigation problem.
+
+## SLAM and Navigation on ROS
+
+### On Simulation
+A lot of our coding is done in simulation. Tutorials specific to simulation can be found below:
+
+* [Modelling the Robot](https://github.com/UTRA-ART/SLAM/wiki/Model-the-Robot):  
+A basic overview of how to model a robot for simulation.
+
+### On Robot
+Tutorials specific to the actual robot can be found below:
+
+
 
 ## Additional Resources
 **General ROS and Technical Help**
-* [Creating a rospy package](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-ROS-Package-that-uses-Python-Scripts)
-* [Model the Robot](https://github.com/UTRA-ART/SLAM/wiki/Model-the-Robot)
 * [Odometry - General Information](https://github.com/UTRA-ART/SLAM/wiki/Odometry---General-Information)
 * [Odometry - Configuring with ROS](https://github.com/UTRA-ART/SLAM/wiki/Odometry---Configuring-with-ROS)
 

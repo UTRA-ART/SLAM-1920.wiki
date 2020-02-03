@@ -1,14 +1,12 @@
 # What is Odometry? #
-In short, Odometry is the use of some form of motion data to calculate the change of a *robot's* pose (position and orientation) over time. Hence it enables one to localize a *robot* given its initial pose.
+In short, odometry is the use of some form of motion data to calculate the change of a robot's pose (position and orientation) over time. Hence it enables one to localize a robot given its initial pose.
 
-According to [Wikipedia](https://en.wikipedia.org/wiki/Odometry):
-- Odometry is the use of data from motion sensors to estimate change in position over time. This method is sensitive to errors due to integration of velocity/acceleration to determine position over time.
+>**Note:** One of the issues with odometry is that it is a form of [dead reckoning](https://en.wikipedia.org/wiki/Dead_reckoning). In other words, new pose information is based off of previous pose information, meaning any errors that develop, are accumulated over time.
 
-According to [TTU Advanced Robotics](http://ttuadvancedrobotics.wikidot.com/odometry):
-- Odometry is the use of collecting data from actuators and encoders to determine position and velocity of a robot from its staring position. Odometry is a form of [Dead Reckoning](https://en.wikipedia.org/wiki/Dead_reckoning) - each new position is based off of the previous position. So any errors developed each time a new position is calculated are accumulated. The further the robot has to travel the more errors it will accumulate since each new position is based off of its previous one.
+## Odometry Techniques
+Odometry can be performed using a multitude of sensors/technologies. We provide a brief list below, each with some advantages and disadvantages.
 
-# How do we Localize using Odometry? #
-The following table was reproduced from the paper [Review of visual odometry: types, approaches, challenges, and applications](https://link.springer.com/article/10.1186/s40064-016-3573-7) and serves as a good summary.
+>**Note**: The following table was reproduced from the paper [Review of visual odometry: types, approaches, challenges, and applications](https://link.springer.com/article/10.1186/s40064-016-3573-7) and serves as a good summary.
 
 |**Sensor/technology**|**Advantages**|**Disadvantages**|
 |:---:|---|---|
@@ -19,7 +17,6 @@ The following table was reproduced from the paper [Review of visual odometry: ty
 | Laser sensor | Similar to sonar sensors but has higher accuracy and scan rate. Return the distance to a single point (rangefinder) or an array of distances (scanner). | Reflection of signal wave is dependent on material or orientation of obstacle surface. Expensive solution. |
 | Optical camera | Images store a huge meaningful information. Provide high localization accuracy. Inexpensive solution. | Requires image-processing and data-extraction techniques. High computational-cost to process images. |
 
-## A more in depth look ##
 ### Rotary Encoders: (Used to measure Wheel Odometry) ###
 In general, the wheel's angular rotation is encoded through some means (mechanical, optical) into a binary code. For some incremental rotation (called the encoder’s resolution), there is a change of state that occurs within the mechanical (eg. physically opening and closing of a circuit) or optical (eg. different optical patterns read) sensor mechanism which is then translated into a binary code. Knowing the resolution and the angle readings in time, one can integrate to determine the change in position.
 - Suffers from position drift and inaccuracy due to wheel slippage, which leads to accumulated errors.

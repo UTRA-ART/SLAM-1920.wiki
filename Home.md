@@ -34,6 +34,13 @@ A basic high-level overview of the SLAM problem.
 A basic high-level overview of the navigation problem.
 
 ## SLAM and Navigation on ROS
+### Using our Packages
+There are several pre-existing SLAM and navigation ROS packages, thus we cannot provide a generic overview here. However, we have provided details on the packages we use below:
+
+* Navigation is done using the [navigation](http://wiki.ros.org/navigation) package (see [using navigation]())
+* SLAM is done using the [rtabmap_ros]() package (see [using rtabmap](http://wiki.ros.org/rtabmap_ros))
+
+ 
 
 ### General ROS and Technical Help
 #### On Simulation

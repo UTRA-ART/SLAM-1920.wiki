@@ -35,13 +35,14 @@ A basic high-level overview of the navigation problem.
 
 ## SLAM and Navigation on ROS
 
-### On Simulation
+### General ROS and Technical Help
+#### On Simulation
 A lot of our coding is done in simulation. Tutorials specific to simulation can be found below:
 
 * [Modelling the Robot](https://github.com/UTRA-ART/SLAM/wiki/Model-the-Robot):  
 A basic overview of how to model a robot for simulation.
 
-### On Robot
+#### On Robot
 Tutorials specific to the actual robot can be found below:
 
 

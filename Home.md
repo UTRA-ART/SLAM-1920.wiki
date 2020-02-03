@@ -21,9 +21,9 @@ How the ROS architecture works.
 ## Getting Started with SLAM and Navigation
 Our sub-team actually handles two logistical components of our robot(s): SLAM, and Navigation
 
-1. Simulatenous Localization and Mapping (SLAM) refers to constructing or updating a map of an unknown environment while simultaneously keeping track of the robot's location within it.
+* Simulatenous Localization and Mapping (SLAM) refers to constructing or updating a map of an unknown environment while simultaneously keeping track of the robot's location within it.
 
-2. Navigation refers to planning a path to take to reach a destination, given a map, and the robot's current location.
+* Navigation refers to planning a path to take to reach a destination, given a map, and the robot's current location.
 
 If you are unfamiliar with SLAM and/or navigation, we have some notes that go into the topics a bit deeper:
 

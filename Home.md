@@ -34,14 +34,6 @@ A basic high-level overview of the SLAM problem.
 A basic high-level overview of the navigation problem.
 
 ## SLAM and Navigation on ROS
-### Using our Packages
-There are several pre-existing SLAM and navigation ROS packages, thus we cannot provide a generic overview here. However, we have provided details on the packages we use below:
-
-* Navigation is done using the [navigation](http://wiki.ros.org/navigation) package (see [using navigation]())
-* SLAM is done using the [rtabmap_ros]() package (see [using rtabmap](http://wiki.ros.org/rtabmap_ros))
-
- 
-
 ### General ROS and Technical Help
 #### On Simulation
 A lot of our coding is done in simulation. Tutorials specific to simulation can be found below:
@@ -51,6 +43,12 @@ A basic overview of how to model a robot for simulation.
 
 #### On Robot
 Tutorials specific to the actual robot can be found below:
+
+### Using our Packages
+There are several pre-existing SLAM and navigation ROS packages, thus we cannot provide a generic overview here. However, we have provided details on the packages we use below:
+
+* Navigation is done using the [navigation](http://wiki.ros.org/navigation) package (see [using navigation]())
+* SLAM is done using the [rtabmap_ros]() package (see [using rtabmap](http://wiki.ros.org/rtabmap_ros))
 
 
 
@@ -63,6 +61,5 @@ Tutorials specific to the actual robot can be found below:
 * [Husky Navigation Stack](https://github.com/UTRA-ART/SLAM/wiki/Creating-a-Package-for-using-the-Navigation-Stack)
 * [Sending Goals to move_base](https://github.com/UTRA-ART/SLAM/wiki/Programmatically-Sending-Goals-to-move_base)
 * [AMCL against a static map](https://github.com/UTRA-ART/SLAM/wiki/AMCL-(localization)-against-a-static-map)
-* [SLAM Package](https://github.com/UTRA-ART/SLAM/wiki/SLAM-Package---Choice)
 * [Information about caffeine_description](https://github.com/UTRA-ART/SLAM/wiki/Information-on-the-caffeine_description-package)
 * [sensor-drivers-list](https://github.com/UTRA-ART/SLAM/wiki/sensor-drivers-list)

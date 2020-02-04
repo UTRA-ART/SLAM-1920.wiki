@@ -33,6 +33,8 @@ An overview of the SLAM problem.
 2. [What is Navigation?]()  
 An overview of the navigation problem.
 
+>**Note:** If you are interested in learning SLAM and/or navigation theory on a deeper level, we have compiled some notes on the topics which you can find [here](https://chandra-gummaluru.github.io/). However, this knowledge is *not* required to continue.
+
 ## SLAM and Navigation on ROS
 ### General ROS and Technical Help
 * [What is Odometry?](https://github.com/UTRA-ART/SLAM/wiki/Odometry---General-Information):  

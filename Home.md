@@ -25,7 +25,7 @@ Our sub-team actually handles two logistical components of our robot(s): SLAM, a
 
 * Navigation refers to planning a path to take to reach a destination, given a map, and the robot's current location.
 
-If you are unfamiliar with SLAM and/or navigation, we have some notes that go into the topics a bit deeper:
+If you are unfamiliar with SLAM and/or navigation, we have some tutorials that give a brief overview below:
 
 1. [What is SLAM?](https://github.com/UTRA-ART/SLAM/wiki/Understanding-Probabilistic-Robotics):  
 An overview of the SLAM problem.

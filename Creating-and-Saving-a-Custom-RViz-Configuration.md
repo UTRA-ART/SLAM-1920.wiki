@@ -1,10 +1,10 @@
 **Written by:** [Trudie Cheung](https://github.com/tcheung99) 
 
-(INCOMPLETE)
-
 _This allows us to customize and save an RViz configuration such that it is loaded automatically upon launch (removing the need to manually add desired topics every time)._
 
-The easiest way to approach this is to use the RViz GUI (though it can be be done through code as well). 
+The method shown is just one way to approach this--besides using the RViz GUI, this can be done through code as well. 
+
+## Saving the RViz Configuration
 
 Start by launching RViz with the following commands:
 
@@ -13,13 +13,16 @@ $ roslaunch caffeine caffeine_gazebo.launch
 $ roslaunch caffeine caffeine_rviz.launch
 $ roslaunch gmap gmapping_navigation.launch robot_model:=caffeine
 ```
-Make the changes that you would like to the RViz configuration. 
-Once you are ready, go to File --> Save Config As with the name with the .rviz extension. (For example, we used rviz_custom.rviz). Save the file within the caffeine package, within the rviz folder. 
 
-If you have created a new configuration file, you must also modify the caffeine_rviz.launch file to reflect the change. 
+Within the RViz GUI, make the configuration changes that you would like save. Once you are ready to save, go to the drop-down menu near the top of the window and click on File --> Save Config As. Save the configuration with the desired name with the .rviz extension (e.g. rviz_custom.rviz), and save it within the `caffeine` package, in the `rviz` folder. 
+
+## Modifying the Launch File 
+If you have saved a configuration file with new name, you must also modify `caffeine_rviz.launch` to reflect this change. Modify the following line in the launch file, replacing [new_name] with the name of your file:
 
 `
-<node name="rviz" pkg="rviz" type="rviz" args="-d $(find caffeine)/rviz/rviz_custom.rviz" output="screen"/>
+<node name="rviz" pkg="rviz" type="rviz" args="-d $(find caffeine)/rviz/[new_name].rviz" output="screen"/>
 `
 
-If you have modified anything within the RViz configuration when you are using it, you will be asked whether or not you want to the save the configuration before exiting. If you would like to keep the changes you have made, clicking save will override the exiting rviz configuration and save the changes. If you do not wish to keep the changes, choose close without saving.
+Now you can see if you have done everything correctly  by running `$ roslaunch caffeine caffeine_rviz.launch`!
+
+Further notes: When using RViz, you may be asked whether or not you want to the save the configuration before exiting/closing. If you would like to keep the changes you have made, clicking save will override the exiting rviz configuration saved within the `caffeine/rviz` folder with the current configuration. If you do not wish to keep the changes, choose close without saving.

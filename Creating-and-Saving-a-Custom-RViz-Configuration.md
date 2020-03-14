@@ -11,7 +11,11 @@ Start by launching RViz with the following commands:
 ```shell
 $ roslaunch caffeine caffeine_gazebo.launch
 $ roslaunch caffeine caffeine_rviz.launch
+
+# For Gmapping navigation use:
 $ roslaunch gmap gmapping_navigation.launch robot_model:=caffeine
+# For RTAB Map navigation use:
+$ roslaunch nav_rtab rtabmap_navigation.launch robot_model:=caffeine
 ```
 
 Within the RViz GUI, make the configuration changes that you would like save. Once you are ready to save, go to the drop-down menu near the top of the window and click on File --> Save Config As. Save the configuration with the desired name with the .rviz extension (e.g. rviz_custom.rviz), and save it within the `caffeine` package, in the `rviz` folder. 

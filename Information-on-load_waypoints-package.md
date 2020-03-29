@@ -39,7 +39,7 @@ if __name__ == "__main__":
     if len(sys.argv) == 2:
         x = int(sys.argv[1])
     else: # Incorrect user input 
-        print (usage())
+        rospy.loginfo(usage())
         sys.exit(1)
 
     rospy.loginfo("Requesting waypoint #%s"%(x))

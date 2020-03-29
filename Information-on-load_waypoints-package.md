@@ -30,7 +30,7 @@ def load_waypoint_client(x):
         return resp
 
     except rospy.ServiceException as e:
-        print( "Service call failed: %s"%(e))
+        rospy.loginfo("Service call failed: %s"%(e))
 
 def usage():
     return "%s [x]"%sys.argv[0]
@@ -42,8 +42,8 @@ if __name__ == "__main__":
         print (usage())
         sys.exit(1)
 
-    print("Requesting waypoint #%s"%(x))
-    print("Waypoint #%s is %s"%(x, load_waypoint_client(x)))
+    rospy.loginfo("Requesting waypoint #%s"%(x))
+    rospy.loginfo("Waypoint #%s is %s"%(x, load_waypoint_client(x)))
 ```
 
 Don't forget to make the script executable with 

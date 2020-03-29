@@ -13,6 +13,8 @@ To edit the waypoints in the json file, navigate to `~/slam-ws/load_waypoints/sc
 To easily test and access the server, first create a new python file in the folder `~/slam-ws/load_waypoints/scripts` called `load_waypoints_client.py`. Copy the following code block into the python file.
 
 ```
+#!/usr/bin/env python
+
 import sys
 import rospy, os, json 
 from load_waypoints.srv import *

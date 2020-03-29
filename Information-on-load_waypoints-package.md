@@ -4,12 +4,12 @@ _This package provides the structures for us to write IGVC GPS waypoints into a 
 
 ## Editing the local file 
 To edit the waypoints in the json file, navigate to `~/slam-ws/load_waypoints/scripts/waypoints.json`. The file is organised such that each coordinate is a json object with the following keys:
-1. id [int]: number to identify waypoint number; this is between 0-3 (inclusive) representing each of the four waypoints  
-2. coordinate 1 [int]: first GPS coordinate  
-3. coordinate 2 [int]: second GPS coordinate 
-3. description [str]: information on the GPS coordinate
+1. id [int]: number to identify waypoint number; this is between 0-3 (inclusive) representing each of the four given waypoints  
+2. coordinate 1 [int]: first point in GPS coordinate  
+3. coordinate 2 [int]: second point in GPS coordinate 
+3. description [str]: information on the waypoint
 
-## Writing a Client Node to Access Server 
+## Writing a Client Node to Access the Server 
 To easily test and access the server, first create a new python file in the folder `~/slam-ws/load_waypoints/scripts` called `load_waypoints_client.py`. Copy the following code block into the python file.
 
 ```

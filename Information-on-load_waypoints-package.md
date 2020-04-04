@@ -23,7 +23,7 @@ def load_waypoint_client(x):
     rospy.wait_for_service('load_waypoint')
     try:
         # Create handle for calling the service 
-        load_waypoint = rospy.ServiceProxy('load_waypoint', LoadWaypoint)
+        load_waypoint = rospy.ServiceProxy('load_waypoint', WaypointRequest)
 
         # This generates the LoadWaypointRequest object, and returns a LoadWaypointResponse object 
         resp = load_waypoint(x)
